@@ -6,8 +6,14 @@ public class LootEntry {
     private int maxCount;
     private String customName;
     private RarityTier rarity;
+    private String nbt;
 
     public LootEntry(String itemId, int minCount, int maxCount, String customName, RarityTier rarity) {
+        this(itemId, minCount, maxCount, customName, rarity, null);
+    }
+
+    public LootEntry(String itemId, int minCount, int maxCount, String customName, RarityTier rarity, String nbt) {
+        this.nbt = nbt;
         this.itemId = itemId;
         this.minCount = minCount;
         this.maxCount = maxCount;
@@ -33,5 +39,9 @@ public class LootEntry {
 
     public RarityTier getRarity() {
         return rarity;
+    }
+
+    public String getNbt() {
+        return nbt;
     }
 }

@@ -1,715 +1,3486 @@
 {
   "GUN": {
     "mythique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Barrett M82A1 Anti-Matériel .50 BMG TaCZ (Mythique)" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "NTW-20 Fusil Lourd Anti-Bunker de l'Apocalypse (Mythique)" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "CheyTac M200 Intervention Sniper Ultime TaCZ (Mythique)" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Minigun M134 Rotatif Lourd TaCZ (Mythique)" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Lance-Roquettes Lourd RPG-7 Apocalyptique TaCZ (Mythique)" },
-      { "id": "daffas_arsenal:heavy_sniper", "min": 1, "max": 1, "name": "Prototype Railgun Électromagnétique Daffa (Mythique)" },
-      { "id": "deltaforce:katana", "min": 1, "max": 1, "name": "Katana en Acier Damas DeltaForce Apocalyptique (Mythique)" },
-      { "id": "deltaforce:tactical_axe", "min": 1, "max": 1, "name": "Hache de Guerre Suprême DeltaForce en Netherite (Mythique)" },
-      { "id": "tacz:ammo_box", "min": 2, "max": 4, "name": "Caisse Blindée de Balles .50 BMG Perforantes (Mythique)" },
-      { "id": "daffas_arsenal:ammo_crate", "min": 1, "max": 2, "name": "Caisse de Munitions Lourdes Daffa (Mythique)" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Barrett M82A1 Anti-Matériel .50 BMG TaCZ (Mythique)",
+        "nbt": "{GunId:\"tacz:m107\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "NTW-20 Fusil Lourd Anti-Bunker de l'Apocalypse (Mythique)",
+        "nbt": "{GunId:\"tacz:m107\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "CheyTac M200 Intervention Sniper Ultime TaCZ (Mythique)",
+        "nbt": "{GunId:\"tacz:m107\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Minigun M134 Rotatif Lourd TaCZ (Mythique)",
+        "nbt": "{GunId:\"tacz:m249\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Lance-Roquettes Lourd RPG-7 Apocalyptique TaCZ (Mythique)",
+        "nbt": "{GunId:\"tacz:rpg7\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "daffas_arsenal:heavy_sniper",
+        "min": 1,
+        "max": 1,
+        "name": "Prototype Railgun Électromagnétique Daffa (Mythique)"
+      },
+      {
+        "id": "deltaforce:katana",
+        "min": 1,
+        "max": 1,
+        "name": "Katana en Acier Damas DeltaForce Apocalyptique (Mythique)"
+      },
+      {
+        "id": "deltaforce:tactical_axe",
+        "min": 1,
+        "max": 1,
+        "name": "Hache de Guerre Suprême DeltaForce en Netherite (Mythique)"
+      },
+      {
+        "id": "tacz:ammo_box",
+        "min": 2,
+        "max": 4,
+        "name": "Caisse Blindée de Balles .50 BMG Perforantes (Mythique)",
+        "nbt": "{AmmoId:\"tacz:50bmg\"}"
+      },
+      {
+        "id": "daffas_arsenal:ammo_crate",
+        "min": 1,
+        "max": 2,
+        "name": "Caisse de Munitions Lourdes Daffa (Mythique)"
+      }
     ],
     "legendaire": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil Sniper AWP / AWM de Haute Précision TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil Sniper SVD Dragunov des Terres Dévastées TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil Sniper Silencieux VSS Vintorez TaCZ" },
-      { "id": "daffas_arsenal:modern_gun", "min": 1, "max": 1, "name": "Fusil DMR Marksman Mk14 EBR Daffa" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut Lourd FN SCAR-H TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut Spécial HK416 TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur Kriss Vector Custom TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe Automatique Saiga-12 / AA-12 TaCZ" },
-      { "id": "deltaforce:karambit", "min": 1, "max": 1, "name": "Karambit DeltaForce en Titane Noir" },
-      { "id": "deltaforce:tomahawk", "min": 1, "max": 1, "name": "Tomahawk Tactique Militaire DeltaForce" },
-      { "id": "minecraft:enchanted_golden_apple", "min": 1, "max": 2, "name": "Sérum Régénérant Ultime de l'Apocalypse" },
-      { "id": "survival_instinct:syringe_adrenaline", "min": 2, "max": 3, "name": "Injecteurs d'Adrénaline Militaire Apocalyptique" },
-      { "id": "tacz:ammo", "min": 40, "max": 80, "name": "Munitions 7.62x39mm Traçantes Apocalyptiques" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil Sniper AWP / AWM de Haute Précision TaCZ",
+        "nbt": "{GunId:\"tacz:ai_awp\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil Sniper SVD Dragunov des Terres Dévastées TaCZ",
+        "nbt": "{GunId:\"tacz:sks_tactical\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil Sniper Silencieux VSS Vintorez TaCZ",
+        "nbt": "{GunId:\"tacz:sks_tactical\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "daffas_arsenal:modern_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil DMR Marksman Mk14 EBR Daffa"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut Lourd FN SCAR-H TaCZ",
+        "nbt": "{GunId:\"tacz:scar_h\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut Spécial HK416 TaCZ",
+        "nbt": "{GunId:\"tacz:hk416d\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur Kriss Vector Custom TaCZ",
+        "nbt": "{GunId:\"tacz:vector45\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe Automatique Saiga-12 / AA-12 TaCZ",
+        "nbt": "{GunId:\"tacz:aa12\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:karambit",
+        "min": 1,
+        "max": 1,
+        "name": "Karambit DeltaForce en Titane Noir"
+      },
+      {
+        "id": "deltaforce:tomahawk",
+        "min": 1,
+        "max": 1,
+        "name": "Tomahawk Tactique Militaire DeltaForce"
+      },
+      {
+        "id": "minecraft:enchanted_golden_apple",
+        "min": 1,
+        "max": 2,
+        "name": "Sérum Régénérant Ultime de l'Apocalypse"
+      },
+      {
+        "id": "survival_instinct:syringe_adrenaline",
+        "min": 2,
+        "max": 3,
+        "name": "Injecteurs d'Adrénaline Militaire Apocalyptique"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 40,
+        "max": 80,
+        "name": "Munitions 7.62x39mm Traçantes Apocalyptiques",
+        "nbt": "{AmmoId:\"tacz:9mm\"}"
+      }
     ],
     "epique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut M4A1 Tactique Militaire TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut AK-47 Renforcé TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut Bullpup Steyr AUG TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut FAMAS / Galil TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe de Combat SPAS-12 TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe Benelli M4 Semi-Auto TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Lourd Desert Eagle .50 AE TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur FN P90 Blindé TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur Compact MP7 TaCZ" },
-      { "id": "deltaforce:machete", "min": 1, "max": 1, "name": "Machette Tactique Lourde DeltaForce" },
-      { "id": "deltaforce:trench_knife", "min": 1, "max": 1, "name": "Couteau de Tranchée Américain DeltaForce" },
-      { "id": "deltaforce:tactical_axe", "min": 1, "max": 1, "name": "Hache de Brèche Militaire DeltaForce" },
-      { "id": "tacz:ammo", "min": 30, "max": 60, "name": "Boîte de Munitions 5.56x45mm OTAN" },
-      { "id": "tacz:ammo", "min": 20, "max": 40, "name": "Cartouches Calibre 12 Slug Perforantes" },
-      { "id": "survivors_arsenal:first_aid_kit", "min": 1, "max": 2, "name": "Trousse Chirurgicale d'Urgence Apocalyptique" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut M4A1 Tactique Militaire TaCZ",
+        "nbt": "{GunId:\"tacz:m4a1\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut AK-47 Renforcé TaCZ",
+        "nbt": "{GunId:\"tacz:ak47\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut Bullpup Steyr AUG TaCZ",
+        "nbt": "{GunId:\"tacz:qbz_95\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut FAMAS / Galil TaCZ",
+        "nbt": "{GunId:\"tacz:qbz_95\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe de Combat SPAS-12 TaCZ",
+        "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe Benelli M4 Semi-Auto TaCZ",
+        "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Lourd Desert Eagle .50 AE TaCZ",
+        "nbt": "{GunId:\"tacz:deagle_golden\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur FN P90 Blindé TaCZ",
+        "nbt": "{GunId:\"tacz:vector45\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur Compact MP7 TaCZ",
+        "nbt": "{GunId:\"tacz:vector45\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:machete",
+        "min": 1,
+        "max": 1,
+        "name": "Machette Tactique Lourde DeltaForce"
+      },
+      {
+        "id": "deltaforce:trench_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Couteau de Tranchée Américain DeltaForce"
+      },
+      {
+        "id": "deltaforce:tactical_axe",
+        "min": 1,
+        "max": 1,
+        "name": "Hache de Brèche Militaire DeltaForce"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 30,
+        "max": 60,
+        "name": "Boîte de Munitions 5.56x45mm OTAN",
+        "nbt": "{AmmoId:\"tacz:556x45\"}"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 20,
+        "max": 40,
+        "name": "Cartouches Calibre 12 Slug Perforantes",
+        "nbt": "{AmmoId:\"tacz:12g\"}"
+      },
+      {
+        "id": "survivors_arsenal:first_aid_kit",
+        "min": 1,
+        "max": 2,
+        "name": "Trousse Chirurgicale d'Urgence Apocalyptique"
+      }
     ],
     "rare": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur MP5 Réglementaire TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur UZI Automatique TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur PP-19 Bizon TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe Remington 870 TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe Mossberg 500 TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Revolver Magnum .357 / .44 Python TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Militaire Beretta M9 TaCZ" },
-      { "id": "deltaforce:combat_knife", "min": 1, "max": 1, "name": "Couteau de Combat DeltaForce en Acier Trempé" },
-      { "id": "deltaforce:crowbar", "min": 1, "max": 1, "name": "Pied-de-Biche Tactique Renforcé DeltaForce" },
-      { "id": "survivors_arsenal:machete", "min": 1, "max": 1, "name": "Machette de Débroussaillage Survivor" },
-      { "id": "minecraft:iron_sword", "min": 1, "max": 1, "name": "Baïonnette Commando en Acier" },
-      { "id": "lesraisins:tactical_vest", "min": 1, "max": 1, "name": "Gilet Pare-Balles Porte-Plaques Apocalyptique" },
-      { "id": "lesraisins:tactical_helmet", "min": 1, "max": 1, "name": "Casque Balistique Léger Apocalyptique" },
-      { "id": "tacz:attachment", "min": 1, "max": 1, "name": "Viseur Point Rouge Reflex" },
-      { "id": "tacz:attachment", "min": 1, "max": 1, "name": "Poignée Tactique Inclinée Anti-Recul" },
-      { "id": "minecraft:glistering_melon_slice", "min": 2, "max": 4, "name": "Trousse de Soins avec Compresses" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur MP5 Réglementaire TaCZ",
+        "nbt": "{GunId:\"tacz:hk_mp5a5\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur UZI Automatique TaCZ",
+        "nbt": "{GunId:\"tacz:uzi\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur PP-19 Bizon TaCZ",
+        "nbt": "{GunId:\"tacz:uzi\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe Remington 870 TaCZ",
+        "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe Mossberg 500 TaCZ",
+        "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Revolver Magnum .357 / .44 Python TaCZ",
+        "nbt": "{GunId:\"tacz:m1911\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Militaire Beretta M9 TaCZ",
+        "nbt": "{GunId:\"tacz:p320\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:combat_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Couteau de Combat DeltaForce en Acier Trempé"
+      },
+      {
+        "id": "deltaforce:crowbar",
+        "min": 1,
+        "max": 1,
+        "name": "Pied-de-Biche Tactique Renforcé DeltaForce"
+      },
+      {
+        "id": "survivors_arsenal:machete",
+        "min": 1,
+        "max": 1,
+        "name": "Machette de Débroussaillage Survivor"
+      },
+      {
+        "id": "minecraft:iron_sword",
+        "min": 1,
+        "max": 1,
+        "name": "Baïonnette Commando en Acier"
+      },
+      {
+        "id": "lesraisins:tactical_vest",
+        "min": 1,
+        "max": 1,
+        "name": "Gilet Pare-Balles Porte-Plaques Apocalyptique"
+      },
+      {
+        "id": "lesraisins:tactical_helmet",
+        "min": 1,
+        "max": 1,
+        "name": "Casque Balistique Léger Apocalyptique"
+      },
+      {
+        "id": "tacz:attachment",
+        "min": 1,
+        "max": 1,
+        "name": "Viseur Point Rouge Reflex",
+        "nbt": "{AttachmentId:\"tacz:sight_rmr\"}"
+      },
+      {
+        "id": "tacz:attachment",
+        "min": 1,
+        "max": 1,
+        "name": "Poignée Tactique Inclinée Anti-Recul",
+        "nbt": "{AttachmentId:\"tacz:grip_vertical_military\"}"
+      },
+      {
+        "id": "minecraft:glistering_melon_slice",
+        "min": 2,
+        "max": 4,
+        "name": "Trousse de Soins avec Compresses"
+      }
     ],
     "peu_commun": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Glock 17 Semi-Auto 9mm TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Colt M1911 .45 Ancien TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Makarov 9mm TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Artisanal 9mm Bricolé de Secours" },
-      { "id": "deltaforce:baton", "min": 1, "max": 1, "name": "Matraque Télescopique en Acier DeltaForce" },
-      { "id": "survivors_arsenal:survival_knife", "min": 1, "max": 1, "name": "Couteau de Bushcraft Survivor" },
-      { "id": "survivors_arsenal:hatchet", "min": 1, "max": 1, "name": "Hachette de Survie Forgée Survivor" },
-      { "id": "survivors_arsenal:spear", "min": 1, "max": 1, "name": "Épieu / Lance de Combat Pointue" },
-      { "id": "deltaforce:tactical_axe", "min": 1, "max": 1, "name": "Hachette Tactique de Corps-à-Corps" },
-      { "id": "minecraft:iron_axe", "min": 1, "max": 1, "name": "Hache d'Abattage en Fer Forgé" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Munitions 9x19mm Parabellum en Nombre" },
-      { "id": "tacz:ammo", "min": 16, "max": 32, "name": "Cartouches Calibre 12 Chevrotine" },
-      { "id": "survivors_arsenal:bandage", "min": 2, "max": 5, "name": "Bandages Médicaux Stérilisés" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Glock 17 Semi-Auto 9mm TaCZ",
+        "nbt": "{GunId:\"tacz:glock_17\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Colt M1911 .45 Ancien TaCZ",
+        "nbt": "{GunId:\"tacz:m1911\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Makarov 9mm TaCZ",
+        "nbt": "{GunId:\"tacz:cz75\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Artisanal 9mm Bricolé de Secours",
+        "nbt": "{GunId:\"tacz:glock_17\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:baton",
+        "min": 1,
+        "max": 1,
+        "name": "Matraque Télescopique en Acier DeltaForce"
+      },
+      {
+        "id": "survivors_arsenal:survival_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Couteau de Bushcraft Survivor"
+      },
+      {
+        "id": "survivors_arsenal:hatchet",
+        "min": 1,
+        "max": 1,
+        "name": "Hachette de Survie Forgée Survivor"
+      },
+      {
+        "id": "survivors_arsenal:spear",
+        "min": 1,
+        "max": 1,
+        "name": "Épieu / Lance de Combat Pointue"
+      },
+      {
+        "id": "deltaforce:tactical_axe",
+        "min": 1,
+        "max": 1,
+        "name": "Hachette Tactique de Corps-à-Corps"
+      },
+      {
+        "id": "minecraft:iron_axe",
+        "min": 1,
+        "max": 1,
+        "name": "Hache d'Abattage en Fer Forgé"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Munitions 9x19mm Parabellum en Nombre",
+        "nbt": "{AmmoId:\"tacz:9mm\"}"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 16,
+        "max": 32,
+        "name": "Cartouches Calibre 12 Chevrotine",
+        "nbt": "{AmmoId:\"tacz:12g\"}"
+      },
+      {
+        "id": "survivors_arsenal:bandage",
+        "min": 2,
+        "max": 5,
+        "name": "Bandages Médicaux Stérilisés"
+      }
     ],
     "commun": [
-      { "id": "minecraft:wooden_sword", "min": 1, "max": 1, "name": "Batte de Baseball en Bois Barbelée Apocalyptique" },
-      { "id": "survivors_arsenal:club", "min": 1, "max": 1, "name": "Gourdin en Bois Clouté de Survie" },
-      { "id": "minecraft:stone_sword", "min": 1, "max": 1, "name": "Couteau Ébréché Taillé dans le Métal" },
-      { "id": "minecraft:stick", "min": 2, "max": 4, "name": "Tuyau de Plomb Rouillé de Fortune" },
-      { "id": "minecraft:bow", "min": 1, "max": 1, "name": "Arc Artisanal de Survie en Bois" },
-      { "id": "minecraft:bread", "min": 2, "max": 6, "name": "Ration de Pain Apocalyptique" },
-      { "id": "minecraft:apple", "min": 2, "max": 5, "name": "Pomme Sauvage de Survie" },
-      { "id": "minecraft:paper", "min": 2, "max": 8, "name": "Bandes de Soin Simple en Tissu" },
-      { "id": "minecraft:oak_log", "min": 2, "max": 6, "name": "Bûches de Chêne pour Barricade" }
+      {
+        "id": "minecraft:wooden_sword",
+        "min": 1,
+        "max": 1,
+        "name": "Batte de Baseball en Bois Barbelée Apocalyptique"
+      },
+      {
+        "id": "survivors_arsenal:club",
+        "min": 1,
+        "max": 1,
+        "name": "Gourdin en Bois Clouté de Survie"
+      },
+      {
+        "id": "minecraft:stone_sword",
+        "min": 1,
+        "max": 1,
+        "name": "Couteau Ébréché Taillé dans le Métal"
+      },
+      {
+        "id": "minecraft:stick",
+        "min": 2,
+        "max": 4,
+        "name": "Tuyau de Plomb Rouillé de Fortune"
+      },
+      {
+        "id": "minecraft:bow",
+        "min": 1,
+        "max": 1,
+        "name": "Arc Artisanal de Survie en Bois"
+      },
+      {
+        "id": "minecraft:bread",
+        "min": 2,
+        "max": 6,
+        "name": "Ration de Pain Apocalyptique"
+      },
+      {
+        "id": "minecraft:apple",
+        "min": 2,
+        "max": 5,
+        "name": "Pomme Sauvage de Survie"
+      },
+      {
+        "id": "minecraft:paper",
+        "min": 2,
+        "max": 8,
+        "name": "Bandes de Soin Simple en Tissu"
+      },
+      {
+        "id": "minecraft:oak_log",
+        "min": 2,
+        "max": 6,
+        "name": "Bûches de Chêne pour Barricade"
+      }
     ]
   },
   "MILITAIRE": {
     "mythique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Barrett M82A1 Anti-Matériel .50 BMG TaCZ (Mythique)" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Lance-Roquettes Lourd RPG-7 des Forces Spéciales (Mythique)" },
-      { "id": "deltaforce:katana", "min": 1, "max": 1, "name": "Katana Commando DeltaForce en Damas (Mythique)" },
-      { "id": "deltaforce:tactical_axe", "min": 1, "max": 1, "name": "Hache de Guerre Lourde DeltaForce (Mythique)" },
-      { "id": "survival_instinct:kevlar_vest", "min": 1, "max": 1, "name": "Armure Exosquelette Lourde Apocalyptique" },
-      { "id": "tacz:ammo_box", "min": 2, "max": 4, "name": "Caisse de Balles .50 BMG Anti-Blindage (Mythique)" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Barrett M82A1 Anti-Matériel .50 BMG TaCZ (Mythique)",
+        "nbt": "{GunId:\"tacz:m107\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Lance-Roquettes Lourd RPG-7 des Forces Spéciales (Mythique)",
+        "nbt": "{GunId:\"tacz:rpg7\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:katana",
+        "min": 1,
+        "max": 1,
+        "name": "Katana Commando DeltaForce en Damas (Mythique)"
+      },
+      {
+        "id": "deltaforce:tactical_axe",
+        "min": 1,
+        "max": 1,
+        "name": "Hache de Guerre Lourde DeltaForce (Mythique)"
+      },
+      {
+        "id": "survival_instinct:kevlar_vest",
+        "min": 1,
+        "max": 1,
+        "name": "Armure Exosquelette Lourde Apocalyptique"
+      },
+      {
+        "id": "tacz:ammo_box",
+        "min": 2,
+        "max": 4,
+        "name": "Caisse de Balles .50 BMG Anti-Blindage (Mythique)",
+        "nbt": "{AmmoId:\"tacz:50bmg\"}"
+      }
     ],
     "legendaire": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil Sniper AWP / AWM Camouflé TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut FN SCAR-H Militaire TaCZ" },
-      { "id": "daffas_arsenal:modern_gun", "min": 1, "max": 1, "name": "Fusil de Précision DMR Mk14 EBR Daffa" },
-      { "id": "deltaforce:karambit", "min": 1, "max": 1, "name": "Karambit Tactique des Forces Spéciales DeltaForce" },
-      { "id": "deltaforce:tomahawk", "min": 1, "max": 1, "name": "Tomahawk de Combat Commando" },
-      { "id": "lesraisins:tactical_helmet", "min": 1, "max": 1, "name": "Casque Balistique avec Vision Nocturne" },
-      { "id": "minecraft:enchanted_golden_apple", "min": 1, "max": 2, "name": "Sérum Médical de Réanimation Apocalyptique" },
-      { "id": "survival_instinct:syringe_adrenaline", "min": 2, "max": 4, "name": "Doses d'Adrénaline Tactique Apocalyptique" },
-      { "id": "tacz:ammo", "min": 40, "max": 80, "name": "Chargeurs de Munitions 7.62mm" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil Sniper AWP / AWM Camouflé TaCZ",
+        "nbt": "{GunId:\"tacz:ai_awp\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut FN SCAR-H Militaire TaCZ",
+        "nbt": "{GunId:\"tacz:scar_h\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "daffas_arsenal:modern_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil de Précision DMR Mk14 EBR Daffa"
+      },
+      {
+        "id": "deltaforce:karambit",
+        "min": 1,
+        "max": 1,
+        "name": "Karambit Tactique des Forces Spéciales DeltaForce"
+      },
+      {
+        "id": "deltaforce:tomahawk",
+        "min": 1,
+        "max": 1,
+        "name": "Tomahawk de Combat Commando"
+      },
+      {
+        "id": "lesraisins:tactical_helmet",
+        "min": 1,
+        "max": 1,
+        "name": "Casque Balistique avec Vision Nocturne"
+      },
+      {
+        "id": "minecraft:enchanted_golden_apple",
+        "min": 1,
+        "max": 2,
+        "name": "Sérum Médical de Réanimation Apocalyptique"
+      },
+      {
+        "id": "survival_instinct:syringe_adrenaline",
+        "min": 2,
+        "max": 4,
+        "name": "Doses d'Adrénaline Tactique Apocalyptique"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 40,
+        "max": 80,
+        "name": "Chargeurs de Munitions 7.62mm",
+        "nbt": "{AmmoId:\"tacz:762x39\"}"
+      }
     ],
     "epique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut M4A1 Militaire TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut AK-47 de Guerre TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe de Combat SPAS-12 TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Lourd Desert Eagle .50 AE TaCZ" },
-      { "id": "deltaforce:machete", "min": 1, "max": 1, "name": "Machette Lourde d'Infanterie DeltaForce" },
-      { "id": "deltaforce:trench_knife", "min": 1, "max": 1, "name": "Couteau de Tranchée Militaire" },
-      { "id": "deltaforce:tactical_axe", "min": 1, "max": 1, "name": "Hache de Brèche Militaire DeltaForce" },
-      { "id": "lesraisins:gas_mask", "min": 1, "max": 1, "name": "Masque à Gaz Anti-Radiations" },
-      { "id": "tacz:ammo", "min": 32, "max": 64, "name": "Munitions 5.56mm OTAN de Guerre" },
-      { "id": "survivors_arsenal:first_aid_kit", "min": 1, "max": 2, "name": "Trousse Chirurgicale Militaire Apocalyptique" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut M4A1 Militaire TaCZ",
+        "nbt": "{GunId:\"tacz:m4a1\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut AK-47 de Guerre TaCZ",
+        "nbt": "{GunId:\"tacz:ak47\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe de Combat SPAS-12 TaCZ",
+        "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Lourd Desert Eagle .50 AE TaCZ",
+        "nbt": "{GunId:\"tacz:deagle_golden\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:machete",
+        "min": 1,
+        "max": 1,
+        "name": "Machette Lourde d'Infanterie DeltaForce"
+      },
+      {
+        "id": "deltaforce:trench_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Couteau de Tranchée Militaire"
+      },
+      {
+        "id": "deltaforce:tactical_axe",
+        "min": 1,
+        "max": 1,
+        "name": "Hache de Brèche Militaire DeltaForce"
+      },
+      {
+        "id": "lesraisins:gas_mask",
+        "min": 1,
+        "max": 1,
+        "name": "Masque à Gaz Anti-Radiations"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 32,
+        "max": 64,
+        "name": "Munitions 5.56mm OTAN de Guerre",
+        "nbt": "{AmmoId:\"tacz:556x45\"}"
+      },
+      {
+        "id": "survivors_arsenal:first_aid_kit",
+        "min": 1,
+        "max": 2,
+        "name": "Trousse Chirurgicale Militaire Apocalyptique"
+      }
     ],
     "rare": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur MP5 Commando TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur UZI Militaire TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe Mossberg 500 TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Beretta M9 Réglementaire TaCZ" },
-      { "id": "deltaforce:combat_knife", "min": 1, "max": 1, "name": "Baïonnette Commando DeltaForce" },
-      { "id": "deltaforce:crowbar", "min": 1, "max": 1, "name": "Pied-de-Biche de Déblaiement Tactique" },
-      { "id": "lesraisins:bulletproof_plate", "min": 1, "max": 2, "name": "Gilet Pare-Balles Céramique Porte-Plaques" },
-      { "id": "tacz:attachment", "min": 1, "max": 1, "name": "Viseur Holographique Militaire" },
-      { "id": "minecraft:glistering_melon_slice", "min": 2, "max": 4, "name": "Trousse Médicale de Terrain Apocalyptique" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur MP5 Commando TaCZ",
+        "nbt": "{GunId:\"tacz:hk_mp5a5\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur UZI Militaire TaCZ",
+        "nbt": "{GunId:\"tacz:uzi\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe Mossberg 500 TaCZ",
+        "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Beretta M9 Réglementaire TaCZ",
+        "nbt": "{GunId:\"tacz:p320\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:combat_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Baïonnette Commando DeltaForce"
+      },
+      {
+        "id": "deltaforce:crowbar",
+        "min": 1,
+        "max": 1,
+        "name": "Pied-de-Biche de Déblaiement Tactique"
+      },
+      {
+        "id": "lesraisins:bulletproof_plate",
+        "min": 1,
+        "max": 2,
+        "name": "Gilet Pare-Balles Céramique Porte-Plaques"
+      },
+      {
+        "id": "tacz:attachment",
+        "min": 1,
+        "max": 1,
+        "name": "Viseur Holographique Militaire",
+        "nbt": "{AttachmentId:\"tacz:sight_eotech_552\"}"
+      },
+      {
+        "id": "minecraft:glistering_melon_slice",
+        "min": 2,
+        "max": 4,
+        "name": "Trousse Médicale de Terrain Apocalyptique"
+      }
     ],
     "peu_commun": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Colt M1911 Ancien TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Glock 17 de Troupe TaCZ" },
-      { "id": "deltaforce:baton", "min": 1, "max": 1, "name": "Matraque d'Intervention en Acier DeltaForce" },
-      { "id": "survivors_arsenal:survival_knife", "min": 1, "max": 1, "name": "Poignard Tactique de Soldat" },
-      { "id": "survivors_arsenal:hatchet", "min": 1, "max": 1, "name": "Hachette Militaire de Campagne" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Munitions 9mm Réglementaires" },
-      { "id": "tacz:ammo", "min": 16, "max": 32, "name": "Cartouches Calibre 12 de Sécurité" },
-      { "id": "survivors_arsenal:bandage", "min": 2, "max": 6, "name": "Bandages Hémostatiques" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Colt M1911 Ancien TaCZ",
+        "nbt": "{GunId:\"tacz:m1911\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Glock 17 de Troupe TaCZ",
+        "nbt": "{GunId:\"tacz:glock_17\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:baton",
+        "min": 1,
+        "max": 1,
+        "name": "Matraque d'Intervention en Acier DeltaForce"
+      },
+      {
+        "id": "survivors_arsenal:survival_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Poignard Tactique de Soldat"
+      },
+      {
+        "id": "survivors_arsenal:hatchet",
+        "min": 1,
+        "max": 1,
+        "name": "Hachette Militaire de Campagne"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Munitions 9mm Réglementaires",
+        "nbt": "{AmmoId:\"tacz:9mm\"}"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 16,
+        "max": 32,
+        "name": "Cartouches Calibre 12 de Sécurité",
+        "nbt": "{AmmoId:\"tacz:12g\"}"
+      },
+      {
+        "id": "survivors_arsenal:bandage",
+        "min": 2,
+        "max": 6,
+        "name": "Bandages Hémostatiques"
+      }
     ],
     "commun": [
-      { "id": "minecraft:wooden_sword", "min": 1, "max": 1, "name": "Matraque de Fortune en Bois Clouté" },
-      { "id": "survivors_arsenal:club", "min": 1, "max": 1, "name": "Gourdin d'Infanterie en Bois" },
-      { "id": "minecraft:stone_sword", "min": 1, "max": 1, "name": "Baïonnette Rouillée de Surplus" },
-      { "id": "minecraft:stick", "min": 2, "max": 4, "name": "Barre de Fer / Bâton d'Armature" },
-      { "id": "minecraft:bread", "min": 2, "max": 6, "name": "Ration de Pain Militaire Apocalyptique" },
-      { "id": "minecraft:paper", "min": 2, "max": 6, "name": "Bandes de Gaze Simple" },
-      { "id": "minecraft:oak_log", "min": 2, "max": 6, "name": "Bûches de Chêne de Fortification" },
-      { "id": "minecraft:iron_boots", "min": 1, "max": 1, "name": "Rangers Militaires de l'Apocalypse" }
+      {
+        "id": "minecraft:wooden_sword",
+        "min": 1,
+        "max": 1,
+        "name": "Matraque de Fortune en Bois Clouté"
+      },
+      {
+        "id": "survivors_arsenal:club",
+        "min": 1,
+        "max": 1,
+        "name": "Gourdin d'Infanterie en Bois"
+      },
+      {
+        "id": "minecraft:stone_sword",
+        "min": 1,
+        "max": 1,
+        "name": "Baïonnette Rouillée de Surplus"
+      },
+      {
+        "id": "minecraft:stick",
+        "min": 2,
+        "max": 4,
+        "name": "Barre de Fer / Bâton d'Armature"
+      },
+      {
+        "id": "minecraft:bread",
+        "min": 2,
+        "max": 6,
+        "name": "Ration de Pain Militaire Apocalyptique"
+      },
+      {
+        "id": "minecraft:paper",
+        "min": 2,
+        "max": 6,
+        "name": "Bandes de Gaze Simple"
+      },
+      {
+        "id": "minecraft:oak_log",
+        "min": 2,
+        "max": 6,
+        "name": "Bûches de Chêne de Fortification"
+      },
+      {
+        "id": "minecraft:iron_boots",
+        "min": 1,
+        "max": 1,
+        "name": "Rangers Militaires de l'Apocalypse"
+      }
     ]
   },
   "POLICE": {
     "mythique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil Sniper Blindé SWAT .50 Apocalyptique" },
-      { "id": "deltaforce:tactical_axe", "min": 1, "max": 1, "name": "Hache Anti-Émeute Renforcée SWAT (Mythique)" },
-      { "id": "tacz:ammo_box", "min": 2, "max": 3, "name": "Caisse de Balles Lourdes Anti-Émeute .50 Apocalyptique" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil Sniper Blindé SWAT .50 Apocalyptique",
+        "nbt": "{GunId:\"tacz:m107\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:tactical_axe",
+        "min": 1,
+        "max": 1,
+        "name": "Hache Anti-Émeute Renforcée SWAT (Mythique)"
+      },
+      {
+        "id": "tacz:ammo_box",
+        "min": 2,
+        "max": 3,
+        "name": "Caisse de Balles Lourdes Anti-Émeute .50 Apocalyptique",
+        "nbt": "{AmmoId:\"tacz:50bmg\"}"
+      }
     ],
     "legendaire": [
-      { "id": "daffas_arsenal:modern_gun", "min": 1, "max": 1, "name": "Fusil de Précision SWAT Apocalyptique" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut Spécial SWAT TaCZ" },
-      { "id": "deltaforce:karambit", "min": 1, "max": 1, "name": "Karambit Tactique de la Police d'Élite" },
-      { "id": "minecraft:enchanted_golden_apple", "min": 1, "max": 1, "name": "Trousse de Réanimation SWAT Apocalyptique" },
-      { "id": "survival_instinct:syringe_adrenaline", "min": 1, "max": 2, "name": "Seringues Médicales d'Adrénaline" },
-      { "id": "tacz:ammo", "min": 30, "max": 60, "name": "Munitions Haute Vitesse Perforantes" }
+      {
+        "id": "daffas_arsenal:modern_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil de Précision SWAT Apocalyptique"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut Spécial SWAT TaCZ",
+        "nbt": "{GunId:\"tacz:m4a1\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:karambit",
+        "min": 1,
+        "max": 1,
+        "name": "Karambit Tactique de la Police d'Élite"
+      },
+      {
+        "id": "minecraft:enchanted_golden_apple",
+        "min": 1,
+        "max": 1,
+        "name": "Trousse de Réanimation SWAT Apocalyptique"
+      },
+      {
+        "id": "survival_instinct:syringe_adrenaline",
+        "min": 1,
+        "max": 2,
+        "name": "Seringues Médicales d'Adrénaline"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 30,
+        "max": 60,
+        "name": "Munitions Haute Vitesse Perforantes",
+        "nbt": "{AmmoId:\"tacz:556x45\"}"
+      }
     ],
     "epique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe Anti-Émeute Calibre 12 Apocalyptique" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe Benelli M4 Police TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Lourd Desert Eagle SWAT TaCZ" },
-      { "id": "deltaforce:machete", "min": 1, "max": 1, "name": "Machette de Dégagement Anti-Émeute" },
-      { "id": "tacz:ammo", "min": 20, "max": 40, "name": "Cartouches Calibre 12 Slug" },
-      { "id": "survivors_arsenal:first_aid_kit", "min": 1, "max": 2, "name": "Kit Médical d'Urgence Police Apocalyptique" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe Anti-Émeute Calibre 12 Apocalyptique",
+        "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe Benelli M4 Police TaCZ",
+        "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Lourd Desert Eagle SWAT TaCZ",
+        "nbt": "{GunId:\"tacz:deagle_golden\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:machete",
+        "min": 1,
+        "max": 1,
+        "name": "Machette de Dégagement Anti-Émeute"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 20,
+        "max": 40,
+        "name": "Cartouches Calibre 12 Slug",
+        "nbt": "{AmmoId:\"tacz:12g\"}"
+      },
+      {
+        "id": "survivors_arsenal:first_aid_kit",
+        "min": 1,
+        "max": 2,
+        "name": "Kit Médical d'Urgence Police Apocalyptique"
+      }
     ],
     "rare": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur SMG MP5 Police TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur UZI Police TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Revolver Python .357 Magnum Police TaCZ" },
-      { "id": "deltaforce:crowbar", "min": 1, "max": 1, "name": "Pied-de-Biche d'Effraction Police DeltaForce" },
-      { "id": "deltaforce:combat_knife", "min": 1, "max": 1, "name": "Dague d'Intervention en Acier" },
-      { "id": "lesraisins:tactical_vest", "min": 1, "max": 1, "name": "Gilet Pare-Balles Police Anti-Émeute" },
-      { "id": "tacz:attachment", "min": 1, "max": 1, "name": "Viseur Point Rouge Laser Apocalyptique" },
-      { "id": "minecraft:glistering_melon_slice", "min": 2, "max": 4, "name": "Trousse de Premiers Secours" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur SMG MP5 Police TaCZ",
+        "nbt": "{GunId:\"tacz:hk_mp5a5\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur UZI Police TaCZ",
+        "nbt": "{GunId:\"tacz:uzi\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Revolver Python .357 Magnum Police TaCZ",
+        "nbt": "{GunId:\"tacz:m1911\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:crowbar",
+        "min": 1,
+        "max": 1,
+        "name": "Pied-de-Biche d'Effraction Police DeltaForce"
+      },
+      {
+        "id": "deltaforce:combat_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Dague d'Intervention en Acier"
+      },
+      {
+        "id": "lesraisins:tactical_vest",
+        "min": 1,
+        "max": 1,
+        "name": "Gilet Pare-Balles Police Anti-Émeute"
+      },
+      {
+        "id": "tacz:attachment",
+        "min": 1,
+        "max": 1,
+        "name": "Viseur Point Rouge Laser Apocalyptique",
+        "nbt": "{AttachmentId:\"tacz:sight_rmr\"}"
+      },
+      {
+        "id": "minecraft:glistering_melon_slice",
+        "min": 2,
+        "max": 4,
+        "name": "Trousse de Premiers Secours"
+      }
     ],
     "peu_commun": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Glock 17 de Service Police TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Compact 9mm de Patrouille" },
-      { "id": "deltaforce:baton", "min": 1, "max": 1, "name": "Matraque Télescopique en Acier DeltaForce" },
-      { "id": "minecraft:stick", "min": 1, "max": 1, "name": "Tonfa / Matraque Lourde de Maintien de l'Ordre" },
-      { "id": "survivors_arsenal:survival_knife", "min": 1, "max": 1, "name": "Couteau Pliant de Patrouille" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Balles 9mm Police" },
-      { "id": "survivors_arsenal:bandage", "min": 2, "max": 5, "name": "Bandage Stérile" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Glock 17 de Service Police TaCZ",
+        "nbt": "{GunId:\"tacz:glock_17\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Compact 9mm de Patrouille",
+        "nbt": "{GunId:\"tacz:glock_17\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:baton",
+        "min": 1,
+        "max": 1,
+        "name": "Matraque Télescopique en Acier DeltaForce"
+      },
+      {
+        "id": "minecraft:stick",
+        "min": 1,
+        "max": 1,
+        "name": "Tonfa / Matraque Lourde de Maintien de l'Ordre"
+      },
+      {
+        "id": "survivors_arsenal:survival_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Couteau Pliant de Patrouille"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Balles 9mm Police",
+        "nbt": "{AmmoId:\"tacz:9mm\"}"
+      },
+      {
+        "id": "survivors_arsenal:bandage",
+        "min": 2,
+        "max": 5,
+        "name": "Bandage Stérile"
+      }
     ],
     "commun": [
-      { "id": "minecraft:wooden_sword", "min": 1, "max": 1, "name": "Matraque en Bois Simple" },
-      { "id": "survivors_arsenal:club", "min": 1, "max": 1, "name": "Gourdin de Défense" },
-      { "id": "minecraft:bread", "min": 2, "max": 5, "name": "Casse-Croûte de Patrouille Apocalyptique" },
-      { "id": "minecraft:paper", "min": 2, "max": 6, "name": "Compresses de Gaze" },
-      { "id": "minecraft:oak_log", "min": 2, "max": 6, "name": "Bûches de Bois de Barrage" },
-      { "id": "minecraft:iron_bars", "min": 1, "max": 3, "name": "Menottes Métalliques Rouillées" }
+      {
+        "id": "minecraft:wooden_sword",
+        "min": 1,
+        "max": 1,
+        "name": "Matraque en Bois Simple"
+      },
+      {
+        "id": "survivors_arsenal:club",
+        "min": 1,
+        "max": 1,
+        "name": "Gourdin de Défense"
+      },
+      {
+        "id": "minecraft:bread",
+        "min": 2,
+        "max": 5,
+        "name": "Casse-Croûte de Patrouille Apocalyptique"
+      },
+      {
+        "id": "minecraft:paper",
+        "min": 2,
+        "max": 6,
+        "name": "Compresses de Gaze"
+      },
+      {
+        "id": "minecraft:oak_log",
+        "min": 2,
+        "max": 6,
+        "name": "Bûches de Bois de Barrage"
+      },
+      {
+        "id": "minecraft:iron_bars",
+        "min": 1,
+        "max": 3,
+        "name": "Menottes Métalliques Rouillées"
+      }
     ]
   },
   "SURVIVANT": {
     "mythique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Barrett M82A1 Anti-Matériel .50 BMG TaCZ (Mythique)" },
-      { "id": "deltaforce:katana", "min": 1, "max": 1, "name": "Katana de Survie Extrême DeltaForce (Mythique)" },
-      { "id": "minecraft:elytra", "min": 1, "max": 1, "name": "Parachute Tactique d'Évacuation Apocalyptique" },
-      { "id": "tacz:ammo_box", "min": 2, "max": 4, "name": "Caisse Blindée .50 BMG de Survie Apocalyptique" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Barrett M82A1 Anti-Matériel .50 BMG TaCZ (Mythique)",
+        "nbt": "{GunId:\"tacz:m107\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:katana",
+        "min": 1,
+        "max": 1,
+        "name": "Katana de Survie Extrême DeltaForce (Mythique)"
+      },
+      {
+        "id": "minecraft:elytra",
+        "min": 1,
+        "max": 1,
+        "name": "Parachute Tactique d'Évacuation Apocalyptique"
+      },
+      {
+        "id": "tacz:ammo_box",
+        "min": 2,
+        "max": 4,
+        "name": "Caisse Blindée .50 BMG de Survie Apocalyptique",
+        "nbt": "{AmmoId:\"tacz:50bmg\"}"
+      }
     ],
     "legendaire": [
-      { "id": "daffas_arsenal:modern_gun", "min": 1, "max": 1, "name": "Fusil DMR Longue Portée de Traqueur Apocalyptique" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil Sniper SVD Dragunov TaCZ" },
-      { "id": "deltaforce:karambit", "min": 1, "max": 1, "name": "Karambit de Survie en Titane DeltaForce" },
-      { "id": "deltaforce:tomahawk", "min": 1, "max": 1, "name": "Tomahawk de Survie Sauvage DeltaForce" },
-      { "id": "minecraft:enchanted_golden_apple", "min": 1, "max": 2, "name": "Ration Médicale Suprême de l'Apocalypse" },
-      { "id": "survival_instinct:syringe_adrenaline", "min": 1, "max": 3, "name": "Injecteurs d'Adrénaline Extrême" },
-      { "id": "survivors_arsenal:sleeping_bag", "min": 1, "max": 1, "name": "Duvet de Grand Froid Extrême" },
-      { "id": "minecraft:clock", "min": 1, "max": 1, "name": "Montre Tactique GPS Étanche" }
+      {
+        "id": "daffas_arsenal:modern_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil DMR Longue Portée de Traqueur Apocalyptique"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil Sniper SVD Dragunov TaCZ",
+        "nbt": "{GunId:\"tacz:sks_tactical\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:karambit",
+        "min": 1,
+        "max": 1,
+        "name": "Karambit de Survie en Titane DeltaForce"
+      },
+      {
+        "id": "deltaforce:tomahawk",
+        "min": 1,
+        "max": 1,
+        "name": "Tomahawk de Survie Sauvage DeltaForce"
+      },
+      {
+        "id": "minecraft:enchanted_golden_apple",
+        "min": 1,
+        "max": 2,
+        "name": "Ration Médicale Suprême de l'Apocalypse"
+      },
+      {
+        "id": "survival_instinct:syringe_adrenaline",
+        "min": 1,
+        "max": 3,
+        "name": "Injecteurs d'Adrénaline Extrême"
+      },
+      {
+        "id": "survivors_arsenal:sleeping_bag",
+        "min": 1,
+        "max": 1,
+        "name": "Duvet de Grand Froid Extrême"
+      },
+      {
+        "id": "minecraft:clock",
+        "min": 1,
+        "max": 1,
+        "name": "Montre Tactique GPS Étanche"
+      }
     ],
     "epique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut AK-47 Tout-Terrain TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe SPAS-12 de Survie TaCZ" },
-      { "id": "deltaforce:machete", "min": 1, "max": 1, "name": "Machette de Survie Lourde DeltaForce" },
-      { "id": "deltaforce:tactical_axe", "min": 1, "max": 1, "name": "Hache de Brousse DeltaForce" },
-      { "id": "survivors_arsenal:canteen", "min": 1, "max": 1, "name": "Gourde Filtrante Purifiante Survivor" },
-      { "id": "survivors_arsenal:first_aid_kit", "min": 1, "max": 2, "name": "Kit Médical et Chirurgical de Brousse" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Munitions 5.56mm Traçantes" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut AK-47 Tout-Terrain TaCZ",
+        "nbt": "{GunId:\"tacz:ak47\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe SPAS-12 de Survie TaCZ",
+        "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:machete",
+        "min": 1,
+        "max": 1,
+        "name": "Machette de Survie Lourde DeltaForce"
+      },
+      {
+        "id": "deltaforce:tactical_axe",
+        "min": 1,
+        "max": 1,
+        "name": "Hache de Brousse DeltaForce"
+      },
+      {
+        "id": "survivors_arsenal:canteen",
+        "min": 1,
+        "max": 1,
+        "name": "Gourde Filtrante Purifiante Survivor"
+      },
+      {
+        "id": "survivors_arsenal:first_aid_kit",
+        "min": 1,
+        "max": 2,
+        "name": "Kit Médical et Chirurgical de Brousse"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Munitions 5.56mm Traçantes",
+        "nbt": "{AmmoId:\"tacz:556x45\"}"
+      }
     ],
     "rare": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe Compact Mossberg 500 TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur MP5 de Survie TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Revolver Magnum .357 de Défense TaCZ" },
-      { "id": "deltaforce:combat_knife", "min": 1, "max": 1, "name": "Couteau de Survie Militaire DeltaForce" },
-      { "id": "deltaforce:crowbar", "min": 1, "max": 1, "name": "Pied-de-Biche de Survie DeltaForce" },
-      { "id": "survivors_arsenal:spear", "min": 1, "max": 1, "name": "Lance / Épieu de Chasse en Fer" },
-      { "id": "lesraisins:tactical_vest", "min": 1, "max": 1, "name": "Gilet Pare-Balles de Randonnée Étanche" },
-      { "id": "tacz:attachment", "min": 1, "max": 1, "name": "Viseur Reflex Tout-Temps" },
-      { "id": "survivors_arsenal:matches", "min": 2, "max": 6, "name": "Boîte d'Allumettes Tempête Apocalyptiques" },
-      { "id": "minecraft:spruce_log", "min": 4, "max": 10, "name": "Bûches de Bois de Survie pour Feu" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe Compact Mossberg 500 TaCZ",
+        "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur MP5 de Survie TaCZ",
+        "nbt": "{GunId:\"tacz:hk_mp5a5\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Revolver Magnum .357 de Défense TaCZ",
+        "nbt": "{GunId:\"tacz:m1911\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:combat_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Couteau de Survie Militaire DeltaForce"
+      },
+      {
+        "id": "deltaforce:crowbar",
+        "min": 1,
+        "max": 1,
+        "name": "Pied-de-Biche de Survie DeltaForce"
+      },
+      {
+        "id": "survivors_arsenal:spear",
+        "min": 1,
+        "max": 1,
+        "name": "Lance / Épieu de Chasse en Fer"
+      },
+      {
+        "id": "lesraisins:tactical_vest",
+        "min": 1,
+        "max": 1,
+        "name": "Gilet Pare-Balles de Randonnée Étanche"
+      },
+      {
+        "id": "tacz:attachment",
+        "min": 1,
+        "max": 1,
+        "name": "Viseur Reflex Tout-Temps",
+        "nbt": "{AttachmentId:\"tacz:sight_rmr\"}"
+      },
+      {
+        "id": "survivors_arsenal:matches",
+        "min": 2,
+        "max": 6,
+        "name": "Boîte d'Allumettes Tempête Apocalyptiques"
+      },
+      {
+        "id": "minecraft:spruce_log",
+        "min": 4,
+        "max": 10,
+        "name": "Bûches de Bois de Survie pour Feu"
+      }
     ],
     "peu_commun": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Glock 17 de Survie TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Makarov 9mm TaCZ" },
-      { "id": "survivors_arsenal:survival_knife", "min": 1, "max": 1, "name": "Couteau de Bushcraft Survivor" },
-      { "id": "survivors_arsenal:hatchet", "min": 1, "max": 1, "name": "Hachette de Bivouac Survivor" },
-      { "id": "survivors_arsenal:machete", "min": 1, "max": 1, "name": "Machette de Débroussaillage Survivor" },
-      { "id": "deltaforce:baton", "min": 1, "max": 1, "name": "Bâton d'Autodéfense en Acier" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Munitions 9mm de Défense" },
-      { "id": "tacz:ammo", "min": 12, "max": 24, "name": "Cartouches Calibre 12" },
-      { "id": "survivors_arsenal:bandage", "min": 2, "max": 5, "name": "Bandages Stériles Imperméables" },
-      { "id": "minecraft:oak_log", "min": 3, "max": 8, "name": "Bûches de Chêne pour Abri" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Glock 17 de Survie TaCZ",
+        "nbt": "{GunId:\"tacz:glock_17\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Makarov 9mm TaCZ",
+        "nbt": "{GunId:\"tacz:cz75\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "survivors_arsenal:survival_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Couteau de Bushcraft Survivor"
+      },
+      {
+        "id": "survivors_arsenal:hatchet",
+        "min": 1,
+        "max": 1,
+        "name": "Hachette de Bivouac Survivor"
+      },
+      {
+        "id": "survivors_arsenal:machete",
+        "min": 1,
+        "max": 1,
+        "name": "Machette de Débroussaillage Survivor"
+      },
+      {
+        "id": "deltaforce:baton",
+        "min": 1,
+        "max": 1,
+        "name": "Bâton d'Autodéfense en Acier"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Munitions 9mm de Défense",
+        "nbt": "{AmmoId:\"tacz:9mm\"}"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 12,
+        "max": 24,
+        "name": "Cartouches Calibre 12",
+        "nbt": "{AmmoId:\"tacz:12g\"}"
+      },
+      {
+        "id": "survivors_arsenal:bandage",
+        "min": 2,
+        "max": 5,
+        "name": "Bandages Stériles Imperméables"
+      },
+      {
+        "id": "minecraft:oak_log",
+        "min": 3,
+        "max": 8,
+        "name": "Bûches de Chêne pour Abri"
+      }
     ],
     "commun": [
-      { "id": "minecraft:wooden_sword", "min": 1, "max": 1, "name": "Batte en Bois Cloutée de Survie" },
-      { "id": "survivors_arsenal:club", "min": 1, "max": 1, "name": "Massue / Gourdin en Bois de Brousse" },
-      { "id": "minecraft:stone_sword", "min": 1, "max": 1, "name": "Couteau de Fortune Taillé dans la Pierre" },
-      { "id": "minecraft:stick", "min": 4, "max": 12, "name": "Épieu en Bois Durci au Feu" },
-      { "id": "minecraft:bread", "min": 2, "max": 6, "name": "Ration de Pain Dur de Survie" },
-      { "id": "minecraft:apple", "min": 2, "max": 5, "name": "Pommes Sauvages" },
-      { "id": "minecraft:birch_log", "min": 2, "max": 6, "name": "Bûches de Bouleau Allume-Feu" },
-      { "id": "minecraft:flint_and_steel", "min": 1, "max": 1, "name": "Vieux Briquet à Essence" }
+      {
+        "id": "minecraft:wooden_sword",
+        "min": 1,
+        "max": 1,
+        "name": "Batte en Bois Cloutée de Survie"
+      },
+      {
+        "id": "survivors_arsenal:club",
+        "min": 1,
+        "max": 1,
+        "name": "Massue / Gourdin en Bois de Brousse"
+      },
+      {
+        "id": "minecraft:stone_sword",
+        "min": 1,
+        "max": 1,
+        "name": "Couteau de Fortune Taillé dans la Pierre"
+      },
+      {
+        "id": "minecraft:stick",
+        "min": 4,
+        "max": 12,
+        "name": "Épieu en Bois Durci au Feu"
+      },
+      {
+        "id": "minecraft:bread",
+        "min": 2,
+        "max": 6,
+        "name": "Ration de Pain Dur de Survie"
+      },
+      {
+        "id": "minecraft:apple",
+        "min": 2,
+        "max": 5,
+        "name": "Pommes Sauvages"
+      },
+      {
+        "id": "minecraft:birch_log",
+        "min": 2,
+        "max": 6,
+        "name": "Bûches de Bouleau Allume-Feu"
+      },
+      {
+        "id": "minecraft:flint_and_steel",
+        "min": 1,
+        "max": 1,
+        "name": "Vieux Briquet à Essence"
+      }
     ]
   },
   "CHASSE_PECHE": {
     "mythique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Barrett M82A1 Chasseur de Monstres .50 BMG (Mythique)" },
-      { "id": "deltaforce:katana", "min": 1, "max": 1, "name": "Katana du Traqueur Suprême DeltaForce (Mythique)" },
-      { "id": "minecraft:trident", "min": 1, "max": 1, "name": "Harpon de Haute Mer en Titane Apocalyptique" },
-      { "id": "tacz:ammo_box", "min": 2, "max": 4, "name": "Caisse de Balles .50 BMG Apocalyptique" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Barrett M82A1 Chasseur de Monstres .50 BMG (Mythique)",
+        "nbt": "{GunId:\"tacz:m107\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:katana",
+        "min": 1,
+        "max": 1,
+        "name": "Katana du Traqueur Suprême DeltaForce (Mythique)"
+      },
+      {
+        "id": "minecraft:trident",
+        "min": 1,
+        "max": 1,
+        "name": "Harpon de Haute Mer en Titane Apocalyptique"
+      },
+      {
+        "id": "tacz:ammo_box",
+        "min": 2,
+        "max": 4,
+        "name": "Caisse de Balles .50 BMG Apocalyptique",
+        "nbt": "{AmmoId:\"tacz:50bmg\"}"
+      }
     ],
     "legendaire": [
-      { "id": "daffas_arsenal:modern_gun", "min": 1, "max": 1, "name": "Carabine de Chasse Gros Gibier TaCZ / Daffa" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil Sniper AWM de Chasse TaCZ" },
-      { "id": "deltaforce:tomahawk", "min": 1, "max": 1, "name": "Tomahawk de Chasseur DeltaForce" },
-      { "id": "deltaforce:karambit", "min": 1, "max": 1, "name": "Karambit de Traqueur DeltaForce" },
-      { "id": "minecraft:enchanted_golden_apple", "min": 1, "max": 1, "name": "Ration de Survie Suprême des Traqueurs Apocalyptiques" },
-      { "id": "survival_instinct:syringe_adrenaline", "min": 1, "max": 2, "name": "Injecteurs d'Adrénaline Majeure" },
-      { "id": "tacz:ammo", "min": 30, "max": 60, "name": "Munitions 7.62mm" }
+      {
+        "id": "daffas_arsenal:modern_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Carabine de Chasse Gros Gibier TaCZ / Daffa"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil Sniper AWM de Chasse TaCZ",
+        "nbt": "{GunId:\"tacz:ai_awp\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:tomahawk",
+        "min": 1,
+        "max": 1,
+        "name": "Tomahawk de Chasseur DeltaForce"
+      },
+      {
+        "id": "deltaforce:karambit",
+        "min": 1,
+        "max": 1,
+        "name": "Karambit de Traqueur DeltaForce"
+      },
+      {
+        "id": "minecraft:enchanted_golden_apple",
+        "min": 1,
+        "max": 1,
+        "name": "Ration de Survie Suprême des Traqueurs Apocalyptiques"
+      },
+      {
+        "id": "survival_instinct:syringe_adrenaline",
+        "min": 1,
+        "max": 2,
+        "name": "Injecteurs d'Adrénaline Majeure"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 30,
+        "max": 60,
+        "name": "Munitions 7.62mm",
+        "nbt": "{AmmoId:\"tacz:762x39\"}"
+      }
     ],
     "epique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe Benelli M4 de Chasse TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Carabine de Chasse Semi-Automatique TaCZ" },
-      { "id": "survivors_arsenal:survival_knife", "min": 1, "max": 1, "name": "Poignard d'Éviscération Apocalyptique" },
-      { "id": "deltaforce:machete", "min": 1, "max": 1, "name": "Machette de Traqueur DeltaForce" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Munitions Calibre Lourd" },
-      { "id": "survivors_arsenal:first_aid_kit", "min": 1, "max": 2, "name": "Trousse Médicale pour Morsures et Plaies" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe Benelli M4 de Chasse TaCZ",
+        "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Carabine de Chasse Semi-Automatique TaCZ",
+        "nbt": "{GunId:\"tacz:spr15hb\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "survivors_arsenal:survival_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Poignard d'Éviscération Apocalyptique"
+      },
+      {
+        "id": "deltaforce:machete",
+        "min": 1,
+        "max": 1,
+        "name": "Machette de Traqueur DeltaForce"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Munitions Calibre Lourd",
+        "nbt": "{AmmoId:\"tacz:308\"}"
+      },
+      {
+        "id": "survivors_arsenal:first_aid_kit",
+        "min": 1,
+        "max": 2,
+        "name": "Trousse Médicale pour Morsures et Plaies"
+      }
     ],
     "rare": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe Calibre 12 Remington 870 TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Revolver Python Magnum .357 TaCZ" },
-      { "id": "deltaforce:combat_knife", "min": 1, "max": 1, "name": "Couteau de Chasseur en Acier DeltaForce" },
-      { "id": "survivors_arsenal:spear", "min": 1, "max": 1, "name": "Épieu de Chasseur Renforcé" },
-      { "id": "lesraisins:tactical_vest", "min": 1, "max": 1, "name": "Gilet en Cuir Épais Porte-Cartouches" },
-      { "id": "tacz:attachment", "min": 1, "max": 1, "name": "Lunette de Tir pour Fusil de Chasse" },
-      { "id": "minecraft:glistering_melon_slice", "min": 2, "max": 4, "name": "Onguent Cicatrisant Apocalyptique" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe Calibre 12 Remington 870 TaCZ",
+        "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Revolver Python Magnum .357 TaCZ",
+        "nbt": "{GunId:\"tacz:m1911\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:combat_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Couteau de Chasseur en Acier DeltaForce"
+      },
+      {
+        "id": "survivors_arsenal:spear",
+        "min": 1,
+        "max": 1,
+        "name": "Épieu de Chasseur Renforcé"
+      },
+      {
+        "id": "lesraisins:tactical_vest",
+        "min": 1,
+        "max": 1,
+        "name": "Gilet en Cuir Épais Porte-Cartouches"
+      },
+      {
+        "id": "tacz:attachment",
+        "min": 1,
+        "max": 1,
+        "name": "Lunette de Tir pour Fusil de Chasse",
+        "nbt": "{AttachmentId:\"tacz:scope_elcan_4x\"}"
+      },
+      {
+        "id": "minecraft:glistering_melon_slice",
+        "min": 2,
+        "max": 4,
+        "name": "Onguent Cicatrisant Apocalyptique"
+      }
     ],
     "peu_commun": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Colt M1911 de Chasse TaCZ" },
-      { "id": "survivors_arsenal:hatchet", "min": 1, "max": 1, "name": "Hachette d'Ébranchage Survivor" },
-      { "id": "survivors_arsenal:survival_knife", "min": 1, "max": 1, "name": "Couteau de Dépeçage" },
-      { "id": "tacz:ammo", "min": 20, "max": 40, "name": "Cartouches Calibre 12 de Chasse" },
-      { "id": "tacz:ammo", "min": 20, "max": 40, "name": "Balles 9mm" },
-      { "id": "survivors_arsenal:bandage", "min": 2, "max": 5, "name": "Bandages Médicaux Étanche" },
-      { "id": "minecraft:oak_log", "min": 3, "max": 8, "name": "Bûches de Chêne pour Affût" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Colt M1911 de Chasse TaCZ",
+        "nbt": "{GunId:\"tacz:m1911\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "survivors_arsenal:hatchet",
+        "min": 1,
+        "max": 1,
+        "name": "Hachette d'Ébranchage Survivor"
+      },
+      {
+        "id": "survivors_arsenal:survival_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Couteau de Dépeçage"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 20,
+        "max": 40,
+        "name": "Cartouches Calibre 12 de Chasse",
+        "nbt": "{AmmoId:\"tacz:12g\"}"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 20,
+        "max": 40,
+        "name": "Balles 9mm",
+        "nbt": "{AmmoId:\"tacz:9mm\"}"
+      },
+      {
+        "id": "survivors_arsenal:bandage",
+        "min": 2,
+        "max": 5,
+        "name": "Bandages Médicaux Étanche"
+      },
+      {
+        "id": "minecraft:oak_log",
+        "min": 3,
+        "max": 8,
+        "name": "Bûches de Chêne pour Affût"
+      }
     ],
     "commun": [
-      { "id": "minecraft:wooden_sword", "min": 1, "max": 1, "name": "Épieu en Bois Taillé de Chasse" },
-      { "id": "survivors_arsenal:club", "min": 1, "max": 1, "name": "Gourdin d'Affût en Bois" },
-      { "id": "minecraft:bread", "min": 2, "max": 5, "name": "Ration de Pain de Chasse Apocalyptique" },
-      { "id": "minecraft:spruce_log", "min": 2, "max": 6, "name": "Bûches de Sapin Forestier" },
-      { "id": "minecraft:string", "min": 2, "max": 8, "name": "Fil de Pêche Transparent" },
-      { "id": "minecraft:stick", "min": 4, "max": 12, "name": "Piquets de Chasse en Bois" }
+      {
+        "id": "minecraft:wooden_sword",
+        "min": 1,
+        "max": 1,
+        "name": "Épieu en Bois Taillé de Chasse"
+      },
+      {
+        "id": "survivors_arsenal:club",
+        "min": 1,
+        "max": 1,
+        "name": "Gourdin d'Affût en Bois"
+      },
+      {
+        "id": "minecraft:bread",
+        "min": 2,
+        "max": 5,
+        "name": "Ration de Pain de Chasse Apocalyptique"
+      },
+      {
+        "id": "minecraft:spruce_log",
+        "min": 2,
+        "max": 6,
+        "name": "Bûches de Sapin Forestier"
+      },
+      {
+        "id": "minecraft:string",
+        "min": 2,
+        "max": 8,
+        "name": "Fil de Pêche Transparent"
+      },
+      {
+        "id": "minecraft:stick",
+        "min": 4,
+        "max": 12,
+        "name": "Piquets de Chasse en Bois"
+      }
     ]
   },
   "BRICOLAGE": {
     "mythique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Découpeur d'Acier Lourd .50 BMG Apocalyptique" },
-      { "id": "deltaforce:tactical_axe", "min": 1, "max": 1, "name": "Hache Industrielle en Acier Damas DeltaForce (Mythique)" },
-      { "id": "tacz:ammo_box", "min": 2, "max": 4, "name": "Caisse Blindée .50 BMG Perforante Apocalyptique" },
-      { "id": "immersiveengineering:ingot_steel", "min": 8, "max": 16, "name": "Lingots d'Acier d'Ingénierie Suprême Apocalyptique" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Découpeur d'Acier Lourd .50 BMG Apocalyptique",
+        "nbt": "{GunId:\"tacz:m107\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:tactical_axe",
+        "min": 1,
+        "max": 1,
+        "name": "Hache Industrielle en Acier Damas DeltaForce (Mythique)"
+      },
+      {
+        "id": "tacz:ammo_box",
+        "min": 2,
+        "max": 4,
+        "name": "Caisse Blindée .50 BMG Perforante Apocalyptique",
+        "nbt": "{AmmoId:\"tacz:50bmg\"}"
+      },
+      {
+        "id": "immersiveengineering:ingot_steel",
+        "min": 8,
+        "max": 16,
+        "name": "Lingots d'Acier d'Ingénierie Suprême Apocalyptique"
+      }
     ],
     "legendaire": [
-      { "id": "daffas_arsenal:modern_gun", "min": 1, "max": 1, "name": "Cloueuse Automatique Modifiée DMR Apocalyptique" },
-      { "id": "deltaforce:crowbar", "min": 1, "max": 1, "name": "Pied-de-Biche Industriel Renforcé DeltaForce" },
-      { "id": "minecraft:enchanted_golden_apple", "min": 1, "max": 1, "name": "Sérum Anti-Tétanos et Régénérant Majeur" },
-      { "id": "survival_instinct:syringe_adrenaline", "min": 1, "max": 2, "name": "Injecteurs d'Adrénaline Ouvrière" },
-      { "id": "tacz:ammo", "min": 30, "max": 60, "name": "Munitions Haute Puissance" },
-      { "id": "immersiveengineering:component_steel", "min": 2, "max": 4, "name": "Composant Mécanique Lourd" }
+      {
+        "id": "daffas_arsenal:modern_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Cloueuse Automatique Modifiée DMR Apocalyptique"
+      },
+      {
+        "id": "deltaforce:crowbar",
+        "min": 1,
+        "max": 1,
+        "name": "Pied-de-Biche Industriel Renforcé DeltaForce"
+      },
+      {
+        "id": "minecraft:enchanted_golden_apple",
+        "min": 1,
+        "max": 1,
+        "name": "Sérum Anti-Tétanos et Régénérant Majeur"
+      },
+      {
+        "id": "survival_instinct:syringe_adrenaline",
+        "min": 1,
+        "max": 2,
+        "name": "Injecteurs d'Adrénaline Ouvrière"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 30,
+        "max": 60,
+        "name": "Munitions Haute Puissance",
+        "nbt": "{AmmoId:\"tacz:308\"}"
+      },
+      {
+        "id": "immersiveengineering:component_steel",
+        "min": 2,
+        "max": 4,
+        "name": "Composant Mécanique Lourd"
+      }
     ],
     "epique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut Militaire d'Atelier Apocalyptique" },
-      { "id": "deltaforce:tactical_axe", "min": 1, "max": 1, "name": "Hache de Brèche Métallique DeltaForce" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Munitions 5.56mm" },
-      { "id": "survivors_arsenal:first_aid_kit", "min": 1, "max": 2, "name": "Trousse Médicale pour Accidents d'Usine" },
-      { "id": "immersiveengineering:wirecoil_copper", "min": 2, "max": 6, "name": "Bobine de Câble de Cuivre" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut Militaire d'Atelier Apocalyptique",
+        "nbt": "{GunId:\"tacz:m4a1\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:tactical_axe",
+        "min": 1,
+        "max": 1,
+        "name": "Hache de Brèche Métallique DeltaForce"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Munitions 5.56mm",
+        "nbt": "{AmmoId:\"tacz:556x45\"}"
+      },
+      {
+        "id": "survivors_arsenal:first_aid_kit",
+        "min": 1,
+        "max": 2,
+        "name": "Trousse Médicale pour Accidents d'Usine"
+      },
+      {
+        "id": "immersiveengineering:wirecoil_copper",
+        "min": 2,
+        "max": 6,
+        "name": "Bobine de Câble de Cuivre"
+      }
     ],
     "rare": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe Calibre 12 d'Atelier Apocalyptique" },
-      { "id": "deltaforce:combat_knife", "min": 1, "max": 1, "name": "Couteau d'Usinage en Acier Trempé" },
-      { "id": "lesraisins:tactical_vest", "min": 1, "max": 1, "name": "Gilet de Protection Ouvrière Renforcé" },
-      { "id": "tacz:attachment", "min": 1, "max": 1, "name": "Laser de Guidage Tactique" },
-      { "id": "immersiveengineering:hammer", "min": 1, "max": 1, "name": "Marteau d'Ingénieur Immersive Apocalyptique" },
-      { "id": "minecraft:dark_oak_log", "min": 4, "max": 12, "name": "Bûches de Chêne Noir Massif" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe Calibre 12 d'Atelier Apocalyptique",
+        "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:combat_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Couteau d'Usinage en Acier Trempé"
+      },
+      {
+        "id": "lesraisins:tactical_vest",
+        "min": 1,
+        "max": 1,
+        "name": "Gilet de Protection Ouvrière Renforcé"
+      },
+      {
+        "id": "tacz:attachment",
+        "min": 1,
+        "max": 1,
+        "name": "Laser de Guidage Tactique",
+        "nbt": "{AttachmentId:\"tacz:laser_pointer\"}"
+      },
+      {
+        "id": "immersiveengineering:hammer",
+        "min": 1,
+        "max": 1,
+        "name": "Marteau d'Ingénieur Immersive Apocalyptique"
+      },
+      {
+        "id": "minecraft:dark_oak_log",
+        "min": 4,
+        "max": 12,
+        "name": "Bûches de Chêne Noir Massif"
+      }
     ],
     "peu_commun": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet 9mm de Chantier TaCZ" },
-      { "id": "deltaforce:tactical_axe", "min": 1, "max": 1, "name": "Hachette d'Ébéniste en Acier Apocalyptique" },
-      { "id": "survivors_arsenal:hatchet", "min": 1, "max": 1, "name": "Hachette d'Atelier en Acier" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Balles 9mm" },
-      { "id": "survivors_arsenal:bandage", "min": 2, "max": 5, "name": "Pansements Adhésifs pour Coupures" },
-      { "id": "minecraft:oak_log", "min": 4, "max": 12, "name": "Bûches de Chêne de Bricolage" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet 9mm de Chantier TaCZ",
+        "nbt": "{GunId:\"tacz:glock_17\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:tactical_axe",
+        "min": 1,
+        "max": 1,
+        "name": "Hachette d'Ébéniste en Acier Apocalyptique"
+      },
+      {
+        "id": "survivors_arsenal:hatchet",
+        "min": 1,
+        "max": 1,
+        "name": "Hachette d'Atelier en Acier"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Balles 9mm",
+        "nbt": "{AmmoId:\"tacz:9mm\"}"
+      },
+      {
+        "id": "survivors_arsenal:bandage",
+        "min": 2,
+        "max": 5,
+        "name": "Pansements Adhésifs pour Coupures"
+      },
+      {
+        "id": "minecraft:oak_log",
+        "min": 4,
+        "max": 12,
+        "name": "Bûches de Chêne de Bricolage"
+      }
     ],
     "commun": [
-      { "id": "minecraft:wooden_sword", "min": 1, "max": 1, "name": "Batte d'Atelier en Bois Cloutée" },
-      { "id": "survivors_arsenal:club", "min": 1, "max": 1, "name": "Masse de Frappe en Bois" },
-      { "id": "minecraft:stick", "min": 4, "max": 12, "name": "Tuyau de Plomb Rouillé d'Atelier" },
-      { "id": "minecraft:bread", "min": 2, "max": 5, "name": "Ration d'Ouvrier Apocalyptique" },
-      { "id": "minecraft:iron_nugget", "min": 8, "max": 24, "name": "Boîte de Clous et Vis" },
-      { "id": "minecraft:oak_log", "min": 2, "max": 8, "name": "Bûches de Chêne Brut" }
+      {
+        "id": "minecraft:wooden_sword",
+        "min": 1,
+        "max": 1,
+        "name": "Batte d'Atelier en Bois Cloutée"
+      },
+      {
+        "id": "survivors_arsenal:club",
+        "min": 1,
+        "max": 1,
+        "name": "Masse de Frappe en Bois"
+      },
+      {
+        "id": "minecraft:stick",
+        "min": 4,
+        "max": 12,
+        "name": "Tuyau de Plomb Rouillé d'Atelier"
+      },
+      {
+        "id": "minecraft:bread",
+        "min": 2,
+        "max": 5,
+        "name": "Ration d'Ouvrier Apocalyptique"
+      },
+      {
+        "id": "minecraft:iron_nugget",
+        "min": 8,
+        "max": 24,
+        "name": "Boîte de Clous et Vis"
+      },
+      {
+        "id": "minecraft:oak_log",
+        "min": 2,
+        "max": 8,
+        "name": "Bûches de Chêne Brut"
+      }
     ]
   },
   "MUNITIONS": {
     "mythique": [
-      { "id": "tacz:ammo_box", "min": 2, "max": 5, "name": "Caisse Blindée .50 BMG Explosive/Perforante Apocalyptique" },
-      { "id": "daffas_arsenal:ammo_crate", "min": 1, "max": 3, "name": "Caisse Lourde Daffa Anti-Blindage Apocalyptique" }
+      {
+        "id": "tacz:ammo_box",
+        "min": 2,
+        "max": 5,
+        "name": "Caisse Blindée .50 BMG Explosive/Perforante Apocalyptique",
+        "nbt": "{AmmoId:\"tacz:50bmg\"}"
+      },
+      {
+        "id": "daffas_arsenal:ammo_crate",
+        "min": 1,
+        "max": 3,
+        "name": "Caisse Lourde Daffa Anti-Blindage Apocalyptique"
+      }
     ],
     "legendaire": [
-      { "id": "tacz:ammo_box", "min": 1, "max": 2, "name": "Boîte Complète de Munitions 7.62x39mm" },
-      { "id": "minecraft:spectral_arrow", "min": 32, "max": 64, "name": "Munitions Incendiaires Traçantes Apocalyptiques" },
-      { "id": "survival_instinct:syringe_adrenaline", "min": 1, "max": 2, "name": "Injecteur Médical d'Adrénaline Apocalyptique" },
-      { "id": "daffas_arsenal:modern_gun", "min": 1, "max": 1, "name": "Carabine Tactique Semi-Automatique" }
+      {
+        "id": "tacz:ammo_box",
+        "min": 1,
+        "max": 2,
+        "name": "Boîte Complète de Munitions 7.62x39mm",
+        "nbt": "{AmmoId:\"tacz:9mm\"}"
+      },
+      {
+        "id": "minecraft:spectral_arrow",
+        "min": 32,
+        "max": 64,
+        "name": "Munitions Incendiaires Traçantes Apocalyptiques"
+      },
+      {
+        "id": "survival_instinct:syringe_adrenaline",
+        "min": 1,
+        "max": 2,
+        "name": "Injecteur Médical d'Adrénaline Apocalyptique"
+      },
+      {
+        "id": "daffas_arsenal:modern_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Carabine Tactique Semi-Automatique"
+      }
     ],
     "epique": [
-      { "id": "tacz:ammo", "min": 40, "max": 80, "name": "Munitions 5.56x45mm OTAN de Guerre" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Munitions .45 ACP Haute Pression" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut Militaire Apocalyptique" },
-      { "id": "survivors_arsenal:first_aid_kit", "min": 1, "max": 2, "name": "Trousse Médicale de Combat Apocalyptique" }
+      {
+        "id": "tacz:ammo",
+        "min": 40,
+        "max": 80,
+        "name": "Munitions 5.56x45mm OTAN de Guerre",
+        "nbt": "{AmmoId:\"tacz:556x45\"}"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Munitions .45 ACP Haute Pression",
+        "nbt": "{AmmoId:\"tacz:45acp\"}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut Militaire Apocalyptique",
+        "nbt": "{GunId:\"tacz:m4a1\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "survivors_arsenal:first_aid_kit",
+        "min": 1,
+        "max": 2,
+        "name": "Trousse Médicale de Combat Apocalyptique"
+      }
     ],
     "rare": [
-      { "id": "tacz:ammo", "min": 20, "max": 40, "name": "Cartouches Calibre 12 Slug Apocalyptiques" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur SMG" },
-      { "id": "lesraisins:tactical_vest", "min": 1, "max": 1, "name": "Gilet de Protection Balistique Apocalyptique" },
-      { "id": "tacz:attachment", "min": 1, "max": 1, "name": "Chargeur Tambour Grande Capacité" },
-      { "id": "minecraft:glistering_melon_slice", "min": 2, "max": 4, "name": "Pansements Compressifs Apocalyptiques" }
+      {
+        "id": "tacz:ammo",
+        "min": 20,
+        "max": 40,
+        "name": "Cartouches Calibre 12 Slug Apocalyptiques",
+        "nbt": "{AmmoId:\"tacz:12g\"}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur SMG",
+        "nbt": "{GunId:\"tacz:uzi\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "lesraisins:tactical_vest",
+        "min": 1,
+        "max": 1,
+        "name": "Gilet de Protection Balistique Apocalyptique"
+      },
+      {
+        "id": "tacz:attachment",
+        "min": 1,
+        "max": 1,
+        "name": "Chargeur Tambour Grande Capacité",
+        "nbt": "{AttachmentId:\"tacz:extended_mag_3\"}"
+      },
+      {
+        "id": "minecraft:glistering_melon_slice",
+        "min": 2,
+        "max": 4,
+        "name": "Pansements Compressifs Apocalyptiques"
+      }
     ],
     "peu_commun": [
-      { "id": "tacz:ammo", "min": 32, "max": 64, "name": "Balles 9x19mm Parabellum en Nombre" },
-      { "id": "tacz:ammo", "min": 16, "max": 32, "name": "Cartouches Calibre 12 de Chasse" },
-      { "id": "deltaforce:combat_knife", "min": 1, "max": 1, "name": "Dague de Combat Tactique Apocalyptique" },
-      { "id": "minecraft:stick", "min": 1, "max": 1, "name": "Matraque en Bois Renforcée Barbelée" },
-      { "id": "survivors_arsenal:bandage", "min": 2, "max": 4, "name": "Bandage Stérile" }
+      {
+        "id": "tacz:ammo",
+        "min": 32,
+        "max": 64,
+        "name": "Balles 9x19mm Parabellum en Nombre",
+        "nbt": "{AmmoId:\"tacz:9mm\"}"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 16,
+        "max": 32,
+        "name": "Cartouches Calibre 12 de Chasse",
+        "nbt": "{AmmoId:\"tacz:12g\"}"
+      },
+      {
+        "id": "deltaforce:combat_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Dague de Combat Tactique Apocalyptique"
+      },
+      {
+        "id": "minecraft:stick",
+        "min": 1,
+        "max": 1,
+        "name": "Matraque en Bois Renforcée Barbelée"
+      },
+      {
+        "id": "survivors_arsenal:bandage",
+        "min": 2,
+        "max": 4,
+        "name": "Bandage Stérile"
+      }
     ],
     "commun": [
-      { "id": "minecraft:arrow", "min": 8, "max": 16, "name": "Flèches Artisanales Apocalyptiques" },
-      { "id": "minecraft:flint", "min": 2, "max": 6, "name": "Silex Taillés de Survie" },
-      { "id": "minecraft:bread", "min": 2, "max": 5, "name": "Ration de Pain Apocalyptique" },
-      { "id": "minecraft:paper", "min": 2, "max": 6, "name": "Bande de Tissu pour Pansement" },
-      { "id": "minecraft:oak_log", "min": 2, "max": 6, "name": "Bûches de Chêne de Barricade" }
+      {
+        "id": "minecraft:arrow",
+        "min": 8,
+        "max": 16,
+        "name": "Flèches Artisanales Apocalyptiques"
+      },
+      {
+        "id": "minecraft:flint",
+        "min": 2,
+        "max": 6,
+        "name": "Silex Taillés de Survie"
+      },
+      {
+        "id": "minecraft:bread",
+        "min": 2,
+        "max": 5,
+        "name": "Ration de Pain Apocalyptique"
+      },
+      {
+        "id": "minecraft:paper",
+        "min": 2,
+        "max": 6,
+        "name": "Bande de Tissu pour Pansement"
+      },
+      {
+        "id": "minecraft:oak_log",
+        "min": 2,
+        "max": 6,
+        "name": "Bûches de Chêne de Barricade"
+      }
     ]
   },
   "HOPITAL": {
     "mythique": [
-      { "id": "survival_instinct:infection_cure", "min": 1, "max": 1, "name": "Antidote Miracle du Virus Zombie Apocalyptique" },
-      { "id": "minecraft:totem_of_undying", "min": 1, "max": 1, "name": "Défibrillateur Miraculeux Apocalyptique" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Barrett M82A1 Anti-Matériel .50 BMG TaCZ (Mythique)" },
-      { "id": "deltaforce:tactical_axe", "min": 1, "max": 1, "name": "Hache Chirurgicale Lourde DeltaForce (Mythique)" },
-      { "id": "tacz:ammo_box", "min": 1, "max": 3, "name": "Caisse de Balles Lourdes .50 BMG Apocalyptique" }
+      {
+        "id": "survival_instinct:infection_cure",
+        "min": 1,
+        "max": 1,
+        "name": "Antidote Miracle du Virus Zombie Apocalyptique"
+      },
+      {
+        "id": "minecraft:totem_of_undying",
+        "min": 1,
+        "max": 1,
+        "name": "Défibrillateur Miraculeux Apocalyptique"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Barrett M82A1 Anti-Matériel .50 BMG TaCZ (Mythique)",
+        "nbt": "{GunId:\"tacz:m107\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:tactical_axe",
+        "min": 1,
+        "max": 1,
+        "name": "Hache Chirurgicale Lourde DeltaForce (Mythique)"
+      },
+      {
+        "id": "tacz:ammo_box",
+        "min": 1,
+        "max": 3,
+        "name": "Caisse de Balles Lourdes .50 BMG Apocalyptique",
+        "nbt": "{AmmoId:\"tacz:50bmg\"}"
+      }
     ],
     "legendaire": [
-      { "id": "minecraft:enchanted_golden_apple", "min": 1, "max": 2, "name": "Sérum Expérimental de Régénération Apocalyptique" },
-      { "id": "survival_instinct:syringe_adrenaline", "min": 2, "max": 4, "name": "Injecteurs d'Adrénaline Médicale Majeure" },
-      { "id": "daffas_arsenal:modern_gun", "min": 1, "max": 1, "name": "Carabine DMR des Gardes Hospitaliers" },
-      { "id": "deltaforce:karambit", "min": 1, "max": 1, "name": "Karambit Médical en Titane DeltaForce" },
-      { "id": "tacz:ammo", "min": 30, "max": 60, "name": "Munitions Haute Puissance" }
+      {
+        "id": "minecraft:enchanted_golden_apple",
+        "min": 1,
+        "max": 2,
+        "name": "Sérum Expérimental de Régénération Apocalyptique"
+      },
+      {
+        "id": "survival_instinct:syringe_adrenaline",
+        "min": 2,
+        "max": 4,
+        "name": "Injecteurs d'Adrénaline Médicale Majeure"
+      },
+      {
+        "id": "daffas_arsenal:modern_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Carabine DMR des Gardes Hospitaliers"
+      },
+      {
+        "id": "deltaforce:karambit",
+        "min": 1,
+        "max": 1,
+        "name": "Karambit Médical en Titane DeltaForce"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 30,
+        "max": 60,
+        "name": "Munitions Haute Puissance",
+        "nbt": "{AmmoId:\"tacz:308\"}"
+      }
     ],
     "epique": [
-      { "id": "survivors_arsenal:first_aid_kit", "min": 2, "max": 3, "name": "Kit Chirurgical Avancé Apocalyptique" },
-      { "id": "minecraft:golden_apple", "min": 2, "max": 4, "name": "Pack Médical de Réanimation" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut M4A1 Hospitalier TaCZ" },
-      { "id": "deltaforce:machete", "min": 1, "max": 1, "name": "Machette de Dégagement Hospitalière" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Balles 5.56mm de Sécurité" }
+      {
+        "id": "survivors_arsenal:first_aid_kit",
+        "min": 2,
+        "max": 3,
+        "name": "Kit Chirurgical Avancé Apocalyptique"
+      },
+      {
+        "id": "minecraft:golden_apple",
+        "min": 2,
+        "max": 4,
+        "name": "Pack Médical de Réanimation"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut M4A1 Hospitalier TaCZ",
+        "nbt": "{GunId:\"tacz:m4a1\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:machete",
+        "min": 1,
+        "max": 1,
+        "name": "Machette de Dégagement Hospitalière"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Balles 5.56mm de Sécurité",
+        "nbt": "{AmmoId:\"tacz:556x45\"}"
+      }
     ],
     "rare": [
-      { "id": "survivors_arsenal:splint", "min": 2, "max": 4, "name": "Attelles Médicales pour Fractures" },
-      { "id": "minecraft:glistering_melon_slice", "min": 3, "max": 6, "name": "Compresses Hémostatiques et Pansements" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur MP5 de Sécurité TaCZ" },
-      { "id": "deltaforce:combat_knife", "min": 1, "max": 1, "name": "Bistouri Tactique en Acier DeltaForce" },
-      { "id": "lesraisins:tactical_vest", "min": 1, "max": 1, "name": "Blouse Blindée en Kevlar Apocalyptique" }
+      {
+        "id": "survivors_arsenal:splint",
+        "min": 2,
+        "max": 4,
+        "name": "Attelles Médicales pour Fractures"
+      },
+      {
+        "id": "minecraft:glistering_melon_slice",
+        "min": 3,
+        "max": 6,
+        "name": "Compresses Hémostatiques et Pansements"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur MP5 de Sécurité TaCZ",
+        "nbt": "{GunId:\"tacz:hk_mp5a5\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:combat_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Bistouri Tactique en Acier DeltaForce"
+      },
+      {
+        "id": "lesraisins:tactical_vest",
+        "min": 1,
+        "max": 1,
+        "name": "Blouse Blindée en Kevlar Apocalyptique"
+      }
     ],
     "peu_commun": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Glock 17 Médical TaCZ" },
-      { "id": "deltaforce:combat_knife", "min": 1, "max": 1, "name": "Scalpel de Corps-à-Corps Apocalyptique" },
-      { "id": "survivors_arsenal:survival_knife", "min": 1, "max": 1, "name": "Couteau Chirurgical Survivor" },
-      { "id": "tacz:ammo", "min": 20, "max": 40, "name": "Balles 9mm Médicales" },
-      { "id": "survivors_arsenal:bandage", "min": 3, "max": 8, "name": "Bandages Stérilisés à l'Alcool" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Glock 17 Médical TaCZ",
+        "nbt": "{GunId:\"tacz:glock_17\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:combat_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Scalpel de Corps-à-Corps Apocalyptique"
+      },
+      {
+        "id": "survivors_arsenal:survival_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Couteau Chirurgical Survivor"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 20,
+        "max": 40,
+        "name": "Balles 9mm Médicales",
+        "nbt": "{AmmoId:\"tacz:9mm\"}"
+      },
+      {
+        "id": "survivors_arsenal:bandage",
+        "min": 3,
+        "max": 8,
+        "name": "Bandages Stérilisés à l'Alcool"
+      }
     ],
     "commun": [
-      { "id": "minecraft:wooden_sword", "min": 1, "max": 1, "name": "Bâton d'Attelle Clouté de Fortune" },
-      { "id": "minecraft:paper", "min": 4, "max": 12, "name": "Bandes de Gaze Simple Apocalyptique" },
-      { "id": "minecraft:glass_bottle", "min": 2, "max": 6, "name": "Flacons d'Alcool à 90°" },
-      { "id": "minecraft:apple", "min": 2, "max": 5, "name": "Pommes de Convalescence" },
-      { "id": "minecraft:bread", "min": 2, "max": 5, "name": "Pain Blanc Hospitalier" }
+      {
+        "id": "minecraft:wooden_sword",
+        "min": 1,
+        "max": 1,
+        "name": "Bâton d'Attelle Clouté de Fortune"
+      },
+      {
+        "id": "minecraft:paper",
+        "min": 4,
+        "max": 12,
+        "name": "Bandes de Gaze Simple Apocalyptique"
+      },
+      {
+        "id": "minecraft:glass_bottle",
+        "min": 2,
+        "max": 6,
+        "name": "Flacons d'Alcool à 90°"
+      },
+      {
+        "id": "minecraft:apple",
+        "min": 2,
+        "max": 5,
+        "name": "Pommes de Convalescence"
+      },
+      {
+        "id": "minecraft:bread",
+        "min": 2,
+        "max": 5,
+        "name": "Pain Blanc Hospitalier"
+      }
     ]
   },
   "FERME": {
     "mythique": [
-      { "id": "minecraft:sniffer_egg", "min": 1, "max": 1, "name": "Graine Primordiale Antique (Œuf de Renifleur Apocalyptique)" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil Lourd du Domaine Agricole .50 BMG Apocalyptique" },
-      { "id": "deltaforce:tactical_axe", "min": 1, "max": 1, "name": "Hache des Moissons Éternelles DeltaForce (Mythique)" },
-      { "id": "tacz:ammo_box", "min": 2, "max": 3, "name": "Caisse de Balles Lourdes .50 BMG Apocalyptique" }
+      {
+        "id": "minecraft:sniffer_egg",
+        "min": 1,
+        "max": 1,
+        "name": "Graine Primordiale Antique (Œuf de Renifleur Apocalyptique)"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil Lourd du Domaine Agricole .50 BMG Apocalyptique",
+        "nbt": "{GunId:\"tacz:m107\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:tactical_axe",
+        "min": 1,
+        "max": 1,
+        "name": "Hache des Moissons Éternelles DeltaForce (Mythique)"
+      },
+      {
+        "id": "tacz:ammo_box",
+        "min": 2,
+        "max": 3,
+        "name": "Caisse de Balles Lourdes .50 BMG Apocalyptique",
+        "nbt": "{AmmoId:\"tacz:50bmg\"}"
+      }
     ],
     "legendaire": [
-      { "id": "daffas_arsenal:modern_gun", "min": 1, "max": 1, "name": "Carabine de Chasse Gros Gibier du Fermier Apocalyptique" },
-      { "id": "deltaforce:machete", "min": 1, "max": 1, "name": "Machette de Récolte Lourde DeltaForce" },
-      { "id": "minecraft:enchanted_golden_apple", "min": 1, "max": 1, "name": "Miel Royal et Élixir Végétal Apocalyptique" },
-      { "id": "survival_instinct:syringe_adrenaline", "min": 1, "max": 2, "name": "Extrait d'Adrénaline Naturelle Forte" },
-      { "id": "tacz:ammo", "min": 30, "max": 60, "name": "Munitions Haute Puissance" },
-      { "id": "kaleidoscope_flora:rare_spore_seeds", "min": 2, "max": 4, "name": "Spores Végétales Rares Kaleidoscope" }
+      {
+        "id": "daffas_arsenal:modern_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Carabine de Chasse Gros Gibier du Fermier Apocalyptique"
+      },
+      {
+        "id": "deltaforce:machete",
+        "min": 1,
+        "max": 1,
+        "name": "Machette de Récolte Lourde DeltaForce"
+      },
+      {
+        "id": "minecraft:enchanted_golden_apple",
+        "min": 1,
+        "max": 1,
+        "name": "Miel Royal et Élixir Végétal Apocalyptique"
+      },
+      {
+        "id": "survival_instinct:syringe_adrenaline",
+        "min": 1,
+        "max": 2,
+        "name": "Extrait d'Adrénaline Naturelle Forte"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 30,
+        "max": 60,
+        "name": "Munitions Haute Puissance",
+        "nbt": "{AmmoId:\"tacz:308\"}"
+      },
+      {
+        "id": "kaleidoscope_flora:rare_spore_seeds",
+        "min": 2,
+        "max": 4,
+        "name": "Spores Végétales Rares Kaleidoscope"
+      }
     ],
     "epique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut AK-47 de Protection du Domaine" },
-      { "id": "deltaforce:tactical_axe", "min": 1, "max": 1, "name": "Hache d'Abattage Fermière DeltaForce" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Munitions 5.56mm" },
-      { "id": "survivors_arsenal:first_aid_kit", "min": 1, "max": 2, "name": "Trousse Médicale Vétérinaire et Soins" },
-      { "id": "kaleidoscope_flora:medicinal_herb_seeds", "min": 2, "max": 6, "name": "Graines d'Herbes Médicinales Apocalyptiques" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut AK-47 de Protection du Domaine",
+        "nbt": "{GunId:\"tacz:ak47\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:tactical_axe",
+        "min": 1,
+        "max": 1,
+        "name": "Hache d'Abattage Fermière DeltaForce"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Munitions 5.56mm",
+        "nbt": "{AmmoId:\"tacz:556x45\"}"
+      },
+      {
+        "id": "survivors_arsenal:first_aid_kit",
+        "min": 1,
+        "max": 2,
+        "name": "Trousse Médicale Vétérinaire et Soins"
+      },
+      {
+        "id": "kaleidoscope_flora:medicinal_herb_seeds",
+        "min": 2,
+        "max": 6,
+        "name": "Graines d'Herbes Médicinales Apocalyptiques"
+      }
     ],
     "rare": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe Calibre 12 de Fermier Apocalyptique" },
-      { "id": "deltaforce:combat_knife", "min": 1, "max": 1, "name": "Couteau d'Éviscération Agricole DeltaForce" },
-      { "id": "survivors_arsenal:spear", "min": 1, "max": 1, "name": "Fourche de Combat en Acier Forgé" },
-      { "id": "lesraisins:tactical_vest", "min": 1, "max": 1, "name": "Tablier en Cuir Blindé Renforcé" },
-      { "id": "minecraft:torchflower_seeds", "min": 2, "max": 6, "name": "Graines de Fleur Torche Antique" },
-      { "id": "minecraft:oak_log", "min": 6, "max": 16, "name": "Grumes de Chêne Fermier Apocalyptique" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe Calibre 12 de Fermier Apocalyptique",
+        "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:combat_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Couteau d'Éviscération Agricole DeltaForce"
+      },
+      {
+        "id": "survivors_arsenal:spear",
+        "min": 1,
+        "max": 1,
+        "name": "Fourche de Combat en Acier Forgé"
+      },
+      {
+        "id": "lesraisins:tactical_vest",
+        "min": 1,
+        "max": 1,
+        "name": "Tablier en Cuir Blindé Renforcé"
+      },
+      {
+        "id": "minecraft:torchflower_seeds",
+        "min": 2,
+        "max": 6,
+        "name": "Graines de Fleur Torche Antique"
+      },
+      {
+        "id": "minecraft:oak_log",
+        "min": 6,
+        "max": 16,
+        "name": "Grumes de Chêne Fermier Apocalyptique"
+      }
     ],
     "peu_commun": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Colt M1911 de Ferme TaCZ" },
-      { "id": "survivors_arsenal:hatchet", "min": 1, "max": 1, "name": "Hachette de Bûcheron Tranchante" },
-      { "id": "survivors_arsenal:machete", "min": 1, "max": 1, "name": "Serpe et Faucille Agricole" },
-      { "id": "tacz:ammo", "min": 20, "max": 40, "name": "Cartouches Calibre 12 de Ferme" },
-      { "id": "tacz:ammo", "min": 20, "max": 40, "name": "Balles 9mm" },
-      { "id": "survivors_arsenal:bandage", "min": 2, "max": 5, "name": "Bandages Ruraux Stériles" },
-      { "id": "minecraft:pumpkin_seeds", "min": 4, "max": 16, "name": "Graines de Citrouille Résistantes" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Colt M1911 de Ferme TaCZ",
+        "nbt": "{GunId:\"tacz:m1911\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "survivors_arsenal:hatchet",
+        "min": 1,
+        "max": 1,
+        "name": "Hachette de Bûcheron Tranchante"
+      },
+      {
+        "id": "survivors_arsenal:machete",
+        "min": 1,
+        "max": 1,
+        "name": "Serpe et Faucille Agricole"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 20,
+        "max": 40,
+        "name": "Cartouches Calibre 12 de Ferme",
+        "nbt": "{AmmoId:\"tacz:12g\"}"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 20,
+        "max": 40,
+        "name": "Balles 9mm",
+        "nbt": "{AmmoId:\"tacz:9mm\"}"
+      },
+      {
+        "id": "survivors_arsenal:bandage",
+        "min": 2,
+        "max": 5,
+        "name": "Bandages Ruraux Stériles"
+      },
+      {
+        "id": "minecraft:pumpkin_seeds",
+        "min": 4,
+        "max": 16,
+        "name": "Graines de Citrouille Résistantes"
+      }
     ],
     "commun": [
-      { "id": "minecraft:wooden_sword", "min": 1, "max": 1, "name": "Fourche en Bois Cloutée de Fermier" },
-      { "id": "survivors_arsenal:club", "min": 1, "max": 1, "name": "Gourdin en Bois de Grange" },
-      { "id": "minecraft:wheat_seeds", "min": 6, "max": 24, "name": "Graines de Blé Doré Résistantes" },
-      { "id": "minecraft:wheat", "min": 6, "max": 18, "name": "Bottes de Paille Sèche" },
-      { "id": "minecraft:bread", "min": 2, "max": 6, "name": "Pain Artisanal de Ferme" },
-      { "id": "minecraft:oak_log", "min": 2, "max": 8, "name": "Bûches de Bois Coupées" }
+      {
+        "id": "minecraft:wooden_sword",
+        "min": 1,
+        "max": 1,
+        "name": "Fourche en Bois Cloutée de Fermier"
+      },
+      {
+        "id": "survivors_arsenal:club",
+        "min": 1,
+        "max": 1,
+        "name": "Gourdin en Bois de Grange"
+      },
+      {
+        "id": "minecraft:wheat_seeds",
+        "min": 6,
+        "max": 24,
+        "name": "Graines de Blé Doré Résistantes"
+      },
+      {
+        "id": "minecraft:wheat",
+        "min": 6,
+        "max": 18,
+        "name": "Bottes de Paille Sèche"
+      },
+      {
+        "id": "minecraft:bread",
+        "min": 2,
+        "max": 6,
+        "name": "Pain Artisanal de Ferme"
+      },
+      {
+        "id": "minecraft:oak_log",
+        "min": 2,
+        "max": 8,
+        "name": "Bûches de Bois Coupées"
+      }
     ]
   },
   "MAGASIN_NOURRITURE": {
     "mythique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Barrett M82A1 .50 BMG de Collection Apocalyptique" },
-      { "id": "deltaforce:katana", "min": 1, "max": 1, "name": "Katana de Maître Restaurateur DeltaForce (Mythique)" },
-      { "id": "minecraft:golden_apple", "min": 2, "max": 4, "name": "Chocolat de Maître Suisse 1945 Vintage Apocalyptique" },
-      { "id": "tacz:ammo_box", "min": 1, "max": 3, "name": "Caisse de Balles .50 BMG Apocalyptique" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Barrett M82A1 .50 BMG de Collection Apocalyptique",
+        "nbt": "{GunId:\"tacz:m107\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:katana",
+        "min": 1,
+        "max": 1,
+        "name": "Katana de Maître Restaurateur DeltaForce (Mythique)"
+      },
+      {
+        "id": "minecraft:golden_apple",
+        "min": 2,
+        "max": 4,
+        "name": "Chocolat de Maître Suisse 1945 Vintage Apocalyptique"
+      },
+      {
+        "id": "tacz:ammo_box",
+        "min": 1,
+        "max": 3,
+        "name": "Caisse de Balles .50 BMG Apocalyptique",
+        "nbt": "{AmmoId:\"tacz:50bmg\"}"
+      }
     ],
     "legendaire": [
-      { "id": "daffas_arsenal:modern_gun", "min": 1, "max": 1, "name": "Fusil de Chasse Prestige du Propriétaire" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut Spécial TaCZ" },
-      { "id": "deltaforce:karambit", "min": 1, "max": 1, "name": "Karambit de Boucher en Titane DeltaForce" },
-      { "id": "minecraft:enchanted_golden_apple", "min": 1, "max": 2, "name": "Compléments de Vitalité Suprêmes Apocalyptiques" },
-      { "id": "kaleidoscope_food:energy_drink", "min": 2, "max": 4, "name": "Boisson Énergisante Ultime Kaleidoscope" },
-      { "id": "tacz:ammo", "min": 30, "max": 60, "name": "Munitions Haute Puissance" }
+      {
+        "id": "daffas_arsenal:modern_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil de Chasse Prestige du Propriétaire"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut Spécial TaCZ",
+        "nbt": "{GunId:\"tacz:m4a1\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:karambit",
+        "min": 1,
+        "max": 1,
+        "name": "Karambit de Boucher en Titane DeltaForce"
+      },
+      {
+        "id": "minecraft:enchanted_golden_apple",
+        "min": 1,
+        "max": 2,
+        "name": "Compléments de Vitalité Suprêmes Apocalyptiques"
+      },
+      {
+        "id": "kaleidoscope_food:energy_drink",
+        "min": 2,
+        "max": 4,
+        "name": "Boisson Énergisante Ultime Kaleidoscope"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 30,
+        "max": 60,
+        "name": "Munitions Haute Puissance",
+        "nbt": "{AmmoId:\"tacz:308\"}"
+      }
     ],
     "epique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut M4A1 des Gardes du Supermarché" },
-      { "id": "deltaforce:machete", "min": 1, "max": 1, "name": "Grande Machette de Découpe DeltaForce" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Munitions 5.56mm" },
-      { "id": "survivors_arsenal:first_aid_kit", "min": 1, "max": 2, "name": "Trousse Médicale du Personnel" },
-      { "id": "kaleidoscope_food:sandwich", "min": 2, "max": 4, "name": "Sandwich Traiteur Poulet Rôti" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut M4A1 des Gardes du Supermarché",
+        "nbt": "{GunId:\"tacz:m4a1\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:machete",
+        "min": 1,
+        "max": 1,
+        "name": "Grande Machette de Découpe DeltaForce"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Munitions 5.56mm",
+        "nbt": "{AmmoId:\"tacz:556x45\"}"
+      },
+      {
+        "id": "survivors_arsenal:first_aid_kit",
+        "min": 1,
+        "max": 2,
+        "name": "Trousse Médicale du Personnel"
+      },
+      {
+        "id": "kaleidoscope_food:sandwich",
+        "min": 2,
+        "max": 4,
+        "name": "Sandwich Traiteur Poulet Rôti"
+      }
     ],
     "rare": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe Calibre 12 de Sécurité Apocalyptique" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur MP5 des Vigiles" },
-      { "id": "deltaforce:combat_knife", "min": 1, "max": 1, "name": "Couteau de Découpe de Boucher en Acier" },
-      { "id": "lesraisins:tactical_vest", "min": 1, "max": 1, "name": "Gilet Pare-Balles des Agents de Sécurité" },
-      { "id": "kaleidoscope_food:chips", "min": 2, "max": 5, "name": "Paquet Familial de Chips Barbecue" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe Calibre 12 de Sécurité Apocalyptique",
+        "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur MP5 des Vigiles",
+        "nbt": "{GunId:\"tacz:hk_mp5a5\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:combat_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Couteau de Découpe de Boucher en Acier"
+      },
+      {
+        "id": "lesraisins:tactical_vest",
+        "min": 1,
+        "max": 1,
+        "name": "Gilet Pare-Balles des Agents de Sécurité"
+      },
+      {
+        "id": "kaleidoscope_food:chips",
+        "min": 2,
+        "max": 5,
+        "name": "Paquet Familial de Chips Barbecue"
+      }
     ],
     "peu_commun": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Glock 17 des Vigiles TaCZ" },
-      { "id": "deltaforce:baton", "min": 1, "max": 1, "name": "Matraque de Vigile en Acier DeltaForce" },
-      { "id": "survivors_arsenal:survival_knife", "min": 1, "max": 1, "name": "Couteau de Cuisine Renforcé" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Balles 9mm des Vigiles" },
-      { "id": "survivors_arsenal:bandage", "min": 2, "max": 5, "name": "Bandages Stériles de Secours" },
-      { "id": "kaleidoscope_food:can_cola", "min": 2, "max": 5, "name": "Canettes de Cola Frais" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Glock 17 des Vigiles TaCZ",
+        "nbt": "{GunId:\"tacz:glock_17\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:baton",
+        "min": 1,
+        "max": 1,
+        "name": "Matraque de Vigile en Acier DeltaForce"
+      },
+      {
+        "id": "survivors_arsenal:survival_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Couteau de Cuisine Renforcé"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Balles 9mm des Vigiles",
+        "nbt": "{AmmoId:\"tacz:9mm\"}"
+      },
+      {
+        "id": "survivors_arsenal:bandage",
+        "min": 2,
+        "max": 5,
+        "name": "Bandages Stériles de Secours"
+      },
+      {
+        "id": "kaleidoscope_food:can_cola",
+        "min": 2,
+        "max": 5,
+        "name": "Canettes de Cola Frais"
+      }
     ],
     "commun": [
-      { "id": "minecraft:wooden_sword", "min": 1, "max": 1, "name": "Rouleau à Pâtisserie Clouté de Combat" },
-      { "id": "survivors_arsenal:club", "min": 1, "max": 1, "name": "Gourdin en Bois de Cagette" },
-      { "id": "minecraft:bread", "min": 3, "max": 8, "name": "Baguettes de Pain Frais Apocalyptique" },
-      { "id": "minecraft:cookie", "min": 6, "max": 16, "name": "Paquets de Biscuits au Chocolat" },
-      { "id": "minecraft:apple", "min": 4, "max": 10, "name": "Pommes Rouges d'Étalage" },
-      { "id": "minecraft:wheat_seeds", "min": 6, "max": 16, "name": "Sachets de Graines Comestibles" }
+      {
+        "id": "minecraft:wooden_sword",
+        "min": 1,
+        "max": 1,
+        "name": "Rouleau à Pâtisserie Clouté de Combat"
+      },
+      {
+        "id": "survivors_arsenal:club",
+        "min": 1,
+        "max": 1,
+        "name": "Gourdin en Bois de Cagette"
+      },
+      {
+        "id": "minecraft:bread",
+        "min": 3,
+        "max": 8,
+        "name": "Baguettes de Pain Frais Apocalyptique"
+      },
+      {
+        "id": "minecraft:cookie",
+        "min": 6,
+        "max": 16,
+        "name": "Paquets de Biscuits au Chocolat"
+      },
+      {
+        "id": "minecraft:apple",
+        "min": 4,
+        "max": 10,
+        "name": "Pommes Rouges d'Étalage"
+      },
+      {
+        "id": "minecraft:wheat_seeds",
+        "min": 6,
+        "max": 16,
+        "name": "Sachets de Graines Comestibles"
+      }
     ]
   },
   "CUISINE": {
     "mythique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Barrett M82A1 du Grand Chef .50 BMG (Mythique)" },
-      { "id": "deltaforce:katana", "min": 1, "max": 1, "name": "Katana de Chef Étoilé en Damas (Mythique)" },
-      { "id": "minecraft:suspicious_stew", "min": 1, "max": 1, "name": "Festin Royal Sacré Ancestral Apocalyptique" },
-      { "id": "tacz:ammo_box", "min": 1, "max": 3, "name": "Caisse de Balles Lourdes .50 Apocalyptique" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Barrett M82A1 du Grand Chef .50 BMG (Mythique)",
+        "nbt": "{GunId:\"tacz:m107\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:katana",
+        "min": 1,
+        "max": 1,
+        "name": "Katana de Chef Étoilé en Damas (Mythique)"
+      },
+      {
+        "id": "minecraft:suspicious_stew",
+        "min": 1,
+        "max": 1,
+        "name": "Festin Royal Sacré Ancestral Apocalyptique"
+      },
+      {
+        "id": "tacz:ammo_box",
+        "min": 1,
+        "max": 3,
+        "name": "Caisse de Balles Lourdes .50 Apocalyptique",
+        "nbt": "{AmmoId:\"tacz:50bmg\"}"
+      }
     ],
     "legendaire": [
-      { "id": "daffas_arsenal:modern_gun", "min": 1, "max": 1, "name": "Fusil de Chasse du Grand Chef Daffa" },
-      { "id": "deltaforce:karambit", "min": 1, "max": 1, "name": "Karambit de Cuisine Moléculaire DeltaForce" },
-      { "id": "minecraft:enchanted_golden_apple", "min": 1, "max": 2, "name": "Élixir Gastronomique de Jouvence Apocalyptique" },
-      { "id": "kaleidoscope_cookery:frying_pan", "min": 1, "max": 1, "name": "Poêle de Chef Émaillée Kaleidoscope" },
-      { "id": "tacz:ammo", "min": 30, "max": 60, "name": "Munitions Haute Puissance" }
+      {
+        "id": "daffas_arsenal:modern_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil de Chasse du Grand Chef Daffa"
+      },
+      {
+        "id": "deltaforce:karambit",
+        "min": 1,
+        "max": 1,
+        "name": "Karambit de Cuisine Moléculaire DeltaForce"
+      },
+      {
+        "id": "minecraft:enchanted_golden_apple",
+        "min": 1,
+        "max": 2,
+        "name": "Élixir Gastronomique de Jouvence Apocalyptique"
+      },
+      {
+        "id": "kaleidoscope_cookery:frying_pan",
+        "min": 1,
+        "max": 1,
+        "name": "Poêle de Chef Émaillée Kaleidoscope"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 30,
+        "max": 60,
+        "name": "Munitions Haute Puissance",
+        "nbt": "{AmmoId:\"tacz:308\"}"
+      }
     ],
     "epique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut AK-47 des Cuisines de Guerre TaCZ" },
-      { "id": "deltaforce:machete", "min": 1, "max": 1, "name": "Grand Hachoir Machette de Cuisine" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Munitions 5.56mm" },
-      { "id": "survivors_arsenal:first_aid_kit", "min": 1, "max": 2, "name": "Trousse Médicale pour Brûlures et Coupures" },
-      { "id": "kaleidoscope_cookery:canned_soup", "min": 2, "max": 5, "name": "Conserves de Soupe Chaude" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut AK-47 des Cuisines de Guerre TaCZ",
+        "nbt": "{GunId:\"tacz:ak47\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:machete",
+        "min": 1,
+        "max": 1,
+        "name": "Grand Hachoir Machette de Cuisine"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Munitions 5.56mm",
+        "nbt": "{AmmoId:\"tacz:556x45\"}"
+      },
+      {
+        "id": "survivors_arsenal:first_aid_kit",
+        "min": 1,
+        "max": 2,
+        "name": "Trousse Médicale pour Brûlures et Coupures"
+      },
+      {
+        "id": "kaleidoscope_cookery:canned_soup",
+        "min": 2,
+        "max": 5,
+        "name": "Conserves de Soupe Chaude"
+      }
     ],
     "rare": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe Calibre 12 Mossberg 500 TaCZ" },
-      { "id": "deltaforce:combat_knife", "min": 1, "max": 1, "name": "Grand Couteau de Découpe en Acier DeltaForce" },
-      { "id": "lesraisins:tactical_vest", "min": 1, "max": 1, "name": "Tablier Ignifugé et Blindé de Chef" },
-      { "id": "minecraft:glistering_melon_slice", "min": 2, "max": 4, "name": "Baume Médical Apaisant" },
-      { "id": "minecraft:mushroom_stew", "min": 2, "max": 4, "name": "Ragoût Forestier Chaud" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe Calibre 12 Mossberg 500 TaCZ",
+        "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:combat_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Grand Couteau de Découpe en Acier DeltaForce"
+      },
+      {
+        "id": "lesraisins:tactical_vest",
+        "min": 1,
+        "max": 1,
+        "name": "Tablier Ignifugé et Blindé de Chef"
+      },
+      {
+        "id": "minecraft:glistering_melon_slice",
+        "min": 2,
+        "max": 4,
+        "name": "Baume Médical Apaisant"
+      },
+      {
+        "id": "minecraft:mushroom_stew",
+        "min": 2,
+        "max": 4,
+        "name": "Ragoût Forestier Chaud"
+      }
     ],
     "peu_commun": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Makarov 9mm TaCZ" },
-      { "id": "deltaforce:tactical_axe", "min": 1, "max": 1, "name": "Hachoir de Boucher en Métal DeltaForce" },
-      { "id": "survivors_arsenal:survival_knife", "min": 1, "max": 1, "name": "Couteau d'Office en Acier" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Munitions 9mm" },
-      { "id": "survivors_arsenal:bandage", "min": 2, "max": 5, "name": "Bandages Stériles pour Brûlures" },
-      { "id": "minecraft:cooked_beef", "min": 2, "max": 5, "name": "Bifteck Cuisiné au Beurre" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Makarov 9mm TaCZ",
+        "nbt": "{GunId:\"tacz:cz75\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:tactical_axe",
+        "min": 1,
+        "max": 1,
+        "name": "Hachoir de Boucher en Métal DeltaForce"
+      },
+      {
+        "id": "survivors_arsenal:survival_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Couteau d'Office en Acier"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Munitions 9mm",
+        "nbt": "{AmmoId:\"tacz:9mm\"}"
+      },
+      {
+        "id": "survivors_arsenal:bandage",
+        "min": 2,
+        "max": 5,
+        "name": "Bandages Stériles pour Brûlures"
+      },
+      {
+        "id": "minecraft:cooked_beef",
+        "min": 2,
+        "max": 5,
+        "name": "Bifteck Cuisiné au Beurre"
+      }
     ],
     "commun": [
-      { "id": "minecraft:wooden_sword", "min": 1, "max": 1, "name": "Planche à Découper Épaisse Cloutée" },
-      { "id": "survivors_arsenal:club", "min": 1, "max": 1, "name": "Pilon en Bois Massif de Cuisine" },
-      { "id": "minecraft:bread", "min": 3, "max": 8, "name": "Baguette de Pain Traditionnelle Apocalyptique" },
-      { "id": "minecraft:spruce_log", "min": 2, "max": 6, "name": "Bûches de Bois de Chauffage" }
+      {
+        "id": "minecraft:wooden_sword",
+        "min": 1,
+        "max": 1,
+        "name": "Planche à Découper Épaisse Cloutée"
+      },
+      {
+        "id": "survivors_arsenal:club",
+        "min": 1,
+        "max": 1,
+        "name": "Pilon en Bois Massif de Cuisine"
+      },
+      {
+        "id": "minecraft:bread",
+        "min": 3,
+        "max": 8,
+        "name": "Baguette de Pain Traditionnelle Apocalyptique"
+      },
+      {
+        "id": "minecraft:spruce_log",
+        "min": 2,
+        "max": 6,
+        "name": "Bûches de Bois de Chauffage"
+      }
     ]
   },
   "PHARMACIE": {
     "mythique": [
-      { "id": "survival_instinct:infection_cure", "min": 1, "max": 1, "name": "Antidote Miracle du Virus Zombie Apocalyptique" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Barrett M82A1 Anti-Matériel .50 BMG TaCZ (Mythique)" },
-      { "id": "deltaforce:katana", "min": 1, "max": 1, "name": "Katana de Décontamination DeltaForce (Mythique)" },
-      { "id": "tacz:ammo_box", "min": 2, "max": 3, "name": "Caisse de Balles Lourdes .50 Apocalyptique" }
+      {
+        "id": "survival_instinct:infection_cure",
+        "min": 1,
+        "max": 1,
+        "name": "Antidote Miracle du Virus Zombie Apocalyptique"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Barrett M82A1 Anti-Matériel .50 BMG TaCZ (Mythique)",
+        "nbt": "{GunId:\"tacz:m107\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:katana",
+        "min": 1,
+        "max": 1,
+        "name": "Katana de Décontamination DeltaForce (Mythique)"
+      },
+      {
+        "id": "tacz:ammo_box",
+        "min": 2,
+        "max": 3,
+        "name": "Caisse de Balles Lourdes .50 Apocalyptique",
+        "nbt": "{AmmoId:\"tacz:50bmg\"}"
+      }
     ],
     "legendaire": [
-      { "id": "minecraft:enchanted_golden_apple", "min": 1, "max": 2, "name": "Sérum Moléculaire Majeur de Guérison Apocalyptique" },
-      { "id": "survival_instinct:syringe_adrenaline", "min": 2, "max": 4, "name": "Injecteurs d'Adrénaline Pharmaceutique" },
-      { "id": "daffas_arsenal:modern_gun", "min": 1, "max": 1, "name": "Fusil DMR des Chercheurs du Laboratoire" },
-      { "id": "deltaforce:karambit", "min": 1, "max": 1, "name": "Karambit Chirurgical en Titane DeltaForce" },
-      { "id": "tacz:ammo", "min": 30, "max": 60, "name": "Munitions Haute Précision" }
+      {
+        "id": "minecraft:enchanted_golden_apple",
+        "min": 1,
+        "max": 2,
+        "name": "Sérum Moléculaire Majeur de Guérison Apocalyptique"
+      },
+      {
+        "id": "survival_instinct:syringe_adrenaline",
+        "min": 2,
+        "max": 4,
+        "name": "Injecteurs d'Adrénaline Pharmaceutique"
+      },
+      {
+        "id": "daffas_arsenal:modern_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil DMR des Chercheurs du Laboratoire"
+      },
+      {
+        "id": "deltaforce:karambit",
+        "min": 1,
+        "max": 1,
+        "name": "Karambit Chirurgical en Titane DeltaForce"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 30,
+        "max": 60,
+        "name": "Munitions Haute Précision",
+        "nbt": "{AmmoId:\"tacz:308\"}"
+      }
     ],
     "epique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur P90 de Sécurité du Labo TaCZ" },
-      { "id": "deltaforce:machete", "min": 1, "max": 1, "name": "Machette de Décontamination DeltaForce" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Munitions 5.56mm" },
-      { "id": "survivors_arsenal:first_aid_kit", "min": 1, "max": 2, "name": "Trousse Médicale Complète de Pharmacie Apocalyptique" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur P90 de Sécurité du Labo TaCZ",
+        "nbt": "{GunId:\"tacz:vector45\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:machete",
+        "min": 1,
+        "max": 1,
+        "name": "Machette de Décontamination DeltaForce"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Munitions 5.56mm",
+        "nbt": "{AmmoId:\"tacz:556x45\"}"
+      },
+      {
+        "id": "survivors_arsenal:first_aid_kit",
+        "min": 1,
+        "max": 2,
+        "name": "Trousse Médicale Complète de Pharmacie Apocalyptique"
+      }
     ],
     "rare": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur MP5 de Sécurité TaCZ" },
-      { "id": "deltaforce:combat_knife", "min": 1, "max": 1, "name": "Scalpel Chirurgical en Acier DeltaForce" },
-      { "id": "lesraisins:tactical_vest", "min": 1, "max": 1, "name": "Blouse Blindée Anti-Contamination Apocalyptique" },
-      { "id": "minecraft:glistering_melon_slice", "min": 2, "max": 5, "name": "Boîte d'Antibiotiques et Soins Apocalyptiques" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur MP5 de Sécurité TaCZ",
+        "nbt": "{GunId:\"tacz:hk_mp5a5\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:combat_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Scalpel Chirurgical en Acier DeltaForce"
+      },
+      {
+        "id": "lesraisins:tactical_vest",
+        "min": 1,
+        "max": 1,
+        "name": "Blouse Blindée Anti-Contamination Apocalyptique"
+      },
+      {
+        "id": "minecraft:glistering_melon_slice",
+        "min": 2,
+        "max": 5,
+        "name": "Boîte d'Antibiotiques et Soins Apocalyptiques"
+      }
     ],
     "peu_commun": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Glock 17 Médical TaCZ" },
-      { "id": "deltaforce:baton", "min": 1, "max": 1, "name": "Matraque Télescopique de Pharmacie" },
-      { "id": "survivors_arsenal:survival_knife", "min": 1, "max": 1, "name": "Scalpel de Survie en Métal" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Balles 9mm" },
-      { "id": "survivors_arsenal:bandage", "min": 2, "max": 5, "name": "Bandages Stérilisés à l'Alcool" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Glock 17 Médical TaCZ",
+        "nbt": "{GunId:\"tacz:glock_17\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:baton",
+        "min": 1,
+        "max": 1,
+        "name": "Matraque Télescopique de Pharmacie"
+      },
+      {
+        "id": "survivors_arsenal:survival_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Scalpel de Survie en Métal"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Balles 9mm",
+        "nbt": "{AmmoId:\"tacz:9mm\"}"
+      },
+      {
+        "id": "survivors_arsenal:bandage",
+        "min": 2,
+        "max": 5,
+        "name": "Bandages Stérilisés à l'Alcool"
+      }
     ],
     "commun": [
-      { "id": "minecraft:wooden_sword", "min": 1, "max": 1, "name": "Tuteur en Bois Renforcé de Survie" },
-      { "id": "minecraft:glass_bottle", "min": 2, "max": 6, "name": "Flacons d'Alcool à 90°" },
-      { "id": "minecraft:paper", "min": 2, "max": 8, "name": "Ordonnances et Bandes de Gaze" },
-      { "id": "minecraft:apple", "min": 2, "max": 5, "name": "Pommes de Cure" }
+      {
+        "id": "minecraft:wooden_sword",
+        "min": 1,
+        "max": 1,
+        "name": "Tuteur en Bois Renforcé de Survie"
+      },
+      {
+        "id": "minecraft:glass_bottle",
+        "min": 2,
+        "max": 6,
+        "name": "Flacons d'Alcool à 90°"
+      },
+      {
+        "id": "minecraft:paper",
+        "min": 2,
+        "max": 8,
+        "name": "Ordonnances et Bandes de Gaze"
+      },
+      {
+        "id": "minecraft:apple",
+        "min": 2,
+        "max": 5,
+        "name": "Pommes de Cure"
+      }
     ]
   },
   "STATION_SERVICE": {
     "mythique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Barrett M82A1 .50 BMG Anti-Véhicules TaCZ (Mythique)" },
-      { "id": "deltaforce:tactical_axe", "min": 1, "max": 1, "name": "Hache de Désincarcération Suprême DeltaForce (Mythique)" },
-      { "id": "immersive_aircraft:engine", "min": 1, "max": 1, "name": "Moteur Aéronautique V12 d'Aéronef Apocalyptique" },
-      { "id": "tacz:ammo_box", "min": 2, "max": 4, "name": "Caisse de Balles .50 BMG Apocalyptique" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Barrett M82A1 .50 BMG Anti-Véhicules TaCZ (Mythique)",
+        "nbt": "{GunId:\"tacz:m107\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:tactical_axe",
+        "min": 1,
+        "max": 1,
+        "name": "Hache de Désincarcération Suprême DeltaForce (Mythique)"
+      },
+      {
+        "id": "immersive_aircraft:engine",
+        "min": 1,
+        "max": 1,
+        "name": "Moteur Aéronautique V12 d'Aéronef Apocalyptique"
+      },
+      {
+        "id": "tacz:ammo_box",
+        "min": 2,
+        "max": 4,
+        "name": "Caisse de Balles .50 BMG Apocalyptique",
+        "nbt": "{AmmoId:\"tacz:50bmg\"}"
+      }
     ],
     "legendaire": [
-      { "id": "daffas_arsenal:modern_gun", "min": 1, "max": 1, "name": "Carabine DMR des Pompistes de l'Apocalypse" },
-      { "id": "deltaforce:crowbar", "min": 1, "max": 1, "name": "Pied-de-Biche Lourd en Acier Trempé DeltaForce" },
-      { "id": "deltaforce:karambit", "min": 1, "max": 1, "name": "Karambit de Mécanicien en Titane" },
-      { "id": "minecraft:enchanted_golden_apple", "min": 1, "max": 1, "name": "Sérum de Récupération Majeur Apocalyptique" },
-      { "id": "civilian_aviation:aviation_fuel", "min": 1, "max": 2, "name": "Bidon de Kérosène Pur" },
-      { "id": "tacz:ammo", "min": 30, "max": 60, "name": "Munitions Haute Puissance" }
+      {
+        "id": "daffas_arsenal:modern_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Carabine DMR des Pompistes de l'Apocalypse"
+      },
+      {
+        "id": "deltaforce:crowbar",
+        "min": 1,
+        "max": 1,
+        "name": "Pied-de-Biche Lourd en Acier Trempé DeltaForce"
+      },
+      {
+        "id": "deltaforce:karambit",
+        "min": 1,
+        "max": 1,
+        "name": "Karambit de Mécanicien en Titane"
+      },
+      {
+        "id": "minecraft:enchanted_golden_apple",
+        "min": 1,
+        "max": 1,
+        "name": "Sérum de Récupération Majeur Apocalyptique"
+      },
+      {
+        "id": "civilian_aviation:aviation_fuel",
+        "min": 1,
+        "max": 2,
+        "name": "Bidon de Kérosène Pur"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 30,
+        "max": 60,
+        "name": "Munitions Haute Puissance",
+        "nbt": "{AmmoId:\"tacz:308\"}"
+      }
     ],
     "epique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut M4A1 de Garde de la Station TaCZ" },
-      { "id": "deltaforce:tactical_axe", "min": 1, "max": 1, "name": "Hache de Brèche de Station-Service" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Munitions 5.56mm" },
-      { "id": "survivors_arsenal:first_aid_kit", "min": 1, "max": 2, "name": "Trousse Médicale pour Grands Brûlés" },
-      { "id": "immersive_aircraft:hull", "min": 1, "max": 1, "name": "Fuselage d'Aéronef Renforcé" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut M4A1 de Garde de la Station TaCZ",
+        "nbt": "{GunId:\"tacz:m4a1\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:tactical_axe",
+        "min": 1,
+        "max": 1,
+        "name": "Hache de Brèche de Station-Service"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Munitions 5.56mm",
+        "nbt": "{AmmoId:\"tacz:556x45\"}"
+      },
+      {
+        "id": "survivors_arsenal:first_aid_kit",
+        "min": 1,
+        "max": 2,
+        "name": "Trousse Médicale pour Grands Brûlés"
+      },
+      {
+        "id": "immersive_aircraft:hull",
+        "min": 1,
+        "max": 1,
+        "name": "Fuselage d'Aéronef Renforcé"
+      }
     ],
     "rare": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil à Pompe Mossberg 500 de Défense TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Revolver Magnum .44 de Pompiste TaCZ" },
-      { "id": "deltaforce:combat_knife", "min": 1, "max": 1, "name": "Poignard de Mécanicien DeltaForce" },
-      { "id": "lesraisins:tactical_vest", "min": 1, "max": 1, "name": "Combinaison Blindée et Ignifugée Apocalyptique" },
-      { "id": "immersive_aircraft:wrench", "min": 1, "max": 1, "name": "Clé Spéciale d'Aviation" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil à Pompe Mossberg 500 de Défense TaCZ",
+        "nbt": "{GunId:\"tacz:m870\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Revolver Magnum .44 de Pompiste TaCZ",
+        "nbt": "{GunId:\"tacz:m1911\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:combat_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Poignard de Mécanicien DeltaForce"
+      },
+      {
+        "id": "lesraisins:tactical_vest",
+        "min": 1,
+        "max": 1,
+        "name": "Combinaison Blindée et Ignifugée Apocalyptique"
+      },
+      {
+        "id": "immersive_aircraft:wrench",
+        "min": 1,
+        "max": 1,
+        "name": "Clé Spéciale d'Aviation"
+      }
     ],
     "peu_commun": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Colt M1911 de Garage TaCZ" },
-      { "id": "deltaforce:crowbar", "min": 1, "max": 1, "name": "Pied-de-Biche et Couteau d'Atelier" },
-      { "id": "survivors_arsenal:survival_knife", "min": 1, "max": 1, "name": "Cutter Blindé d'Atelier" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Balles 9mm" },
-      { "id": "survivors_arsenal:bandage", "min": 2, "max": 5, "name": "Bandages Stériles" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Colt M1911 de Garage TaCZ",
+        "nbt": "{GunId:\"tacz:m1911\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:crowbar",
+        "min": 1,
+        "max": 1,
+        "name": "Pied-de-Biche et Couteau d'Atelier"
+      },
+      {
+        "id": "survivors_arsenal:survival_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Cutter Blindé d'Atelier"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Balles 9mm",
+        "nbt": "{AmmoId:\"tacz:9mm\"}"
+      },
+      {
+        "id": "survivors_arsenal:bandage",
+        "min": 2,
+        "max": 5,
+        "name": "Bandages Stériles"
+      }
     ],
     "commun": [
-      { "id": "minecraft:wooden_sword", "min": 1, "max": 1, "name": "Clé en Bois Lourd Cloutée" },
-      { "id": "survivors_arsenal:club", "min": 1, "max": 1, "name": "Massue Bricolée de Garage" },
-      { "id": "minecraft:stick", "min": 2, "max": 6, "name": "Barre Métallique de Démontage" },
-      { "id": "minecraft:bread", "min": 2, "max": 5, "name": "Sandwich de Station-Service Apocalyptique" },
-      { "id": "minecraft:coal", "min": 4, "max": 12, "name": "Charbon et Résidus d'Huile" }
+      {
+        "id": "minecraft:wooden_sword",
+        "min": 1,
+        "max": 1,
+        "name": "Clé en Bois Lourd Cloutée"
+      },
+      {
+        "id": "survivors_arsenal:club",
+        "min": 1,
+        "max": 1,
+        "name": "Massue Bricolée de Garage"
+      },
+      {
+        "id": "minecraft:stick",
+        "min": 2,
+        "max": 6,
+        "name": "Barre Métallique de Démontage"
+      },
+      {
+        "id": "minecraft:bread",
+        "min": 2,
+        "max": 5,
+        "name": "Sandwich de Station-Service Apocalyptique"
+      },
+      {
+        "id": "minecraft:coal",
+        "min": 4,
+        "max": 12,
+        "name": "Charbon et Résidus d'Huile"
+      }
     ]
   },
   "BANQUE": {
     "mythique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Barrett M82A1 .50 BMG Or 24K Apocalyptique (Mythique)" },
-      { "id": "deltaforce:katana", "min": 1, "max": 1, "name": "Katana Sertie de Diamants DeltaForce (Mythique)" },
-      { "id": "tacz:attachment", "min": 1, "max": 1, "name": "Chargeur d'Or 24K Gucci & Vuitton Suprême Apocalyptique" },
-      { "id": "tacz:ammo_box", "min": 2, "max": 4, "name": "Caisse de Balles .50 BMG Perforantes Apocalyptique" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Barrett M82A1 .50 BMG Or 24K Apocalyptique (Mythique)",
+        "nbt": "{GunId:\"tacz:m107\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:katana",
+        "min": 1,
+        "max": 1,
+        "name": "Katana Sertie de Diamants DeltaForce (Mythique)"
+      },
+      {
+        "id": "tacz:attachment",
+        "min": 1,
+        "max": 1,
+        "name": "Chargeur d'Or 24K Gucci & Vuitton Suprême Apocalyptique",
+        "nbt": "{AttachmentId:\"tacz:extended_mag_3\"}"
+      },
+      {
+        "id": "tacz:ammo_box",
+        "min": 2,
+        "max": 4,
+        "name": "Caisse de Balles .50 BMG Perforantes Apocalyptique",
+        "nbt": "{AmmoId:\"tacz:50bmg\"}"
+      }
     ],
     "legendaire": [
-      { "id": "daffas_arsenal:modern_gun", "min": 1, "max": 1, "name": "Carabine DMR d'Élite des Convoyeurs de Fonds" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil Sniper AWM des Tireurs d'Élite Bancaires" },
-      { "id": "deltaforce:karambit", "min": 1, "max": 1, "name": "Karambit Doré des Coffres DeltaForce" },
-      { "id": "minecraft:enchanted_golden_apple", "min": 1, "max": 2, "name": "Sérum de Jouvence des Banquiers Suisses Apocalyptique" },
-      { "id": "minecraft:emerald_block", "min": 1, "max": 3, "name": "Bloc d'Émeraudes Royales" },
-      { "id": "tacz:ammo", "min": 30, "max": 60, "name": "Munitions Haute Puissance" }
+      {
+        "id": "daffas_arsenal:modern_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Carabine DMR d'Élite des Convoyeurs de Fonds"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil Sniper AWM des Tireurs d'Élite Bancaires",
+        "nbt": "{GunId:\"tacz:ai_awp\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:karambit",
+        "min": 1,
+        "max": 1,
+        "name": "Karambit Doré des Coffres DeltaForce"
+      },
+      {
+        "id": "minecraft:enchanted_golden_apple",
+        "min": 1,
+        "max": 2,
+        "name": "Sérum de Jouvence des Banquiers Suisses Apocalyptique"
+      },
+      {
+        "id": "minecraft:emerald_block",
+        "min": 1,
+        "max": 3,
+        "name": "Bloc d'Émeraudes Royales"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 30,
+        "max": 60,
+        "name": "Munitions Haute Puissance",
+        "nbt": "{AmmoId:\"tacz:308\"}"
+      }
     ],
     "epique": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Fusil d'Assaut M4A1 Automatique des Coffres-Forts" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Lourd Desert Eagle .50 AE des Convoyeurs" },
-      { "id": "deltaforce:machete", "min": 1, "max": 1, "name": "Machette Tactique des Agents de Sécurité" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Munitions 5.56mm" },
-      { "id": "survivors_arsenal:first_aid_kit", "min": 1, "max": 2, "name": "Trousse Médicale du Personnel Bancaire" },
-      { "id": "minecraft:diamond", "min": 2, "max": 6, "name": "Diamants d'Anvers" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Fusil d'Assaut M4A1 Automatique des Coffres-Forts",
+        "nbt": "{GunId:\"tacz:m4a1\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Lourd Desert Eagle .50 AE des Convoyeurs",
+        "nbt": "{GunId:\"tacz:deagle_golden\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:machete",
+        "min": 1,
+        "max": 1,
+        "name": "Machette Tactique des Agents de Sécurité"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Munitions 5.56mm",
+        "nbt": "{AmmoId:\"tacz:556x45\"}"
+      },
+      {
+        "id": "survivors_arsenal:first_aid_kit",
+        "min": 1,
+        "max": 2,
+        "name": "Trousse Médicale du Personnel Bancaire"
+      },
+      {
+        "id": "minecraft:diamond",
+        "min": 2,
+        "max": 6,
+        "name": "Diamants d'Anvers"
+      }
     ],
     "rare": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur MP5 des Gardes du Coffre TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Mitrailleur P90 de Surveillance TaCZ" },
-      { "id": "deltaforce:combat_knife", "min": 1, "max": 1, "name": "Dague de Combat en Acier DeltaForce" },
-      { "id": "lesraisins:tactical_vest", "min": 1, "max": 1, "name": "Gilet Pare-Balles des Convoyeurs Apocalyptique" },
-      { "id": "minecraft:gold_ingot", "min": 3, "max": 8, "name": "Lingots d'Or 24 Carats" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur MP5 des Gardes du Coffre TaCZ",
+        "nbt": "{GunId:\"tacz:hk_mp5a5\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Mitrailleur P90 de Surveillance TaCZ",
+        "nbt": "{GunId:\"tacz:vector45\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:combat_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Dague de Combat en Acier DeltaForce"
+      },
+      {
+        "id": "lesraisins:tactical_vest",
+        "min": 1,
+        "max": 1,
+        "name": "Gilet Pare-Balles des Convoyeurs Apocalyptique"
+      },
+      {
+        "id": "minecraft:gold_ingot",
+        "min": 3,
+        "max": 8,
+        "name": "Lingots d'Or 24 Carats"
+      }
     ],
     "peu_commun": [
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Glock 17 des Gardes TaCZ" },
-      { "id": "tacz:modern_kinetic_gun", "min": 1, "max": 1, "name": "Pistolet Beretta M9 des Convoyeurs TaCZ" },
-      { "id": "deltaforce:baton", "min": 1, "max": 1, "name": "Matraque d'Intervention en Titane DeltaForce" },
-      { "id": "survivors_arsenal:survival_knife", "min": 1, "max": 1, "name": "Poignard de Sécurité Bancaire" },
-      { "id": "tacz:ammo", "min": 24, "max": 48, "name": "Balles 9mm des Convoyeurs" },
-      { "id": "survivors_arsenal:bandage", "min": 2, "max": 5, "name": "Bandages Stériles" }
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Glock 17 des Gardes TaCZ",
+        "nbt": "{GunId:\"tacz:glock_17\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "tacz:modern_kinetic_gun",
+        "min": 1,
+        "max": 1,
+        "name": "Pistolet Beretta M9 des Convoyeurs TaCZ",
+        "nbt": "{GunId:\"tacz:p320\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0}"
+      },
+      {
+        "id": "deltaforce:baton",
+        "min": 1,
+        "max": 1,
+        "name": "Matraque d'Intervention en Titane DeltaForce"
+      },
+      {
+        "id": "survivors_arsenal:survival_knife",
+        "min": 1,
+        "max": 1,
+        "name": "Poignard de Sécurité Bancaire"
+      },
+      {
+        "id": "tacz:ammo",
+        "min": 24,
+        "max": 48,
+        "name": "Balles 9mm des Convoyeurs",
+        "nbt": "{AmmoId:\"tacz:9mm\"}"
+      },
+      {
+        "id": "survivors_arsenal:bandage",
+        "min": 2,
+        "max": 5,
+        "name": "Bandages Stériles"
+      }
     ],
     "commun": [
-      { "id": "minecraft:wooden_sword", "min": 1, "max": 1, "name": "Bâton d'Autodéfense en Bois Massif" },
-      { "id": "survivors_arsenal:club", "min": 1, "max": 1, "name": "Massue des Sous-Sols" },
-      { "id": "minecraft:bread", "min": 2, "max": 5, "name": "Ration des Employés de Banque Apocalyptique" },
-      { "id": "minecraft:paper", "min": 8, "max": 32, "name": "Liasses de Billets Dévalués et Bandages" },
-      { "id": "minecraft:copper_ingot", "min": 4, "max": 10, "name": "Pièces de Monnaie en Cuivre" }
+      {
+        "id": "minecraft:wooden_sword",
+        "min": 1,
+        "max": 1,
+        "name": "Bâton d'Autodéfense en Bois Massif"
+      },
+      {
+        "id": "survivors_arsenal:club",
+        "min": 1,
+        "max": 1,
+        "name": "Massue des Sous-Sols"
+      },
+      {
+        "id": "minecraft:bread",
+        "min": 2,
+        "max": 5,
+        "name": "Ration des Employés de Banque Apocalyptique"
+      },
+      {
+        "id": "minecraft:paper",
+        "min": 8,
+        "max": 32,
+        "name": "Liasses de Billets Dévalués et Bandages"
+      },
+      {
+        "id": "minecraft:copper_ingot",
+        "min": 4,
+        "max": 10,
+        "name": "Pièces de Monnaie en Cuivre"
+      }
     ]
   }
 }

@@ -4,6 +4,7 @@ import com.google.gson.*;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.ListTag;
+import net.minecraft.nbt.TagParser;
 import net.minecraft.nbt.StringTag;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
@@ -13,35 +14,53 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraftforge.common.capabilities.ForgeCapabilities;
-import net.minecraftforge.items.IItemHandler;
 import net.minecraftforge.items.IItemHandlerModifiable;
 import net.minecraft.world.level.block.entity.BlockEntity;
 
 import java.io.File;
-import java.io.FileReader;
-import java.io.FileWriter;
 import java.io.IOException;
+import java.io.InputStreamReader;
+import java.io.OutputStreamWriter;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.nio.charset.StandardCharsets;
 import java.util.*;
 
+import com.mojang.logging.LogUtils;
+import org.slf4j.Logger;
+
 public class LootManager {
+    private static final Logger LOGGER = LogUtils.getLogger();
+    private static final Set<String> WARNED_IDS = new HashSet<>();
     private static final Map<LootTheme, Map<RarityTier, List<LootEntry>>> THEME_LOOTS = new EnumMap<>(LootTheme.class);
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
 
     public static void initialize(File configFolder) {
+        THEME_LOOTS.clear();
+        WARNED_IDS.clear();
         if (!configFolder.exists()) {
             configFolder.mkdirs();
         }
         File configFile = new File(configFolder, "loot_tables.json");
         if (!configFile.exists()) {
             createDefaultConfig(configFile);
+            THEME_LOOTS.clear();
         }
         loadConfig(configFile);
+        int total = 0;
+        for (Map<RarityTier, List<LootEntry>> m : THEME_LOOTS.values())
+            for (List<LootEntry> l : m.values()) total += l.size();
+        LOGGER.info("[RelootMod] {} entrées de loot chargées depuis {}", total, configFile.getAbsolutePath());
     }
 
     private static void registerEntry(LootTheme theme, RarityTier rarity, String itemId, int min, int max, String name) {
+        registerEntry(theme, rarity, itemId, min, max, name, null);
+    }
+
+    private static void registerEntry(LootTheme theme, RarityTier rarity, String itemId, int min, int max, String name, String nbt) {
         THEME_LOOTS.computeIfAbsent(theme, t -> new EnumMap<>(RarityTier.class))
                    .computeIfAbsent(rarity, r -> new ArrayList<>())
-                   .add(new LootEntry(itemId, min, max, name, rarity));
+                   .add(new LootEntry(itemId, min, max, name, rarity, nbt));
     }
 
     public static void populateContainer(BlockEntity blockEntity, LootTheme theme) {
@@ -112,21 +131,40 @@ public class LootManager {
             return new ItemStack(Items.BREAD);
         }
 
-        LootEntry entry = entries.get(random.nextInt(entries.size()));
-        ResourceLocation res = new ResourceLocation(entry.getItemId());
-        Item item = BuiltInRegistries.ITEM.get(res);
-        if (item == Items.AIR) {
-            item = Items.BREAD;
-        }
+        // On essaie plusieurs entrées : si l'ID n'existe pas (mod absent), on passe à la suivante
+        List<LootEntry> pool = new ArrayList<>(entries);
+        Collections.shuffle(pool, new Random(random.nextLong()));
+        for (LootEntry entry : pool) {
+            ResourceLocation res = ResourceLocation.tryParse(entry.getItemId());
+            Item item = (res == null) ? Items.AIR : BuiltInRegistries.ITEM.get(res);
+            if (item == Items.AIR) {
+                if (WARNED_IDS.add(entry.getItemId())) {
+                    LOGGER.warn("[RelootMod] Item introuvable (mod absent ou mauvais ID) : {}", entry.getItemId());
+                }
+                continue;
+            }
 
-        int count = entry.getMinCount();
-        if (entry.getMaxCount() > entry.getMinCount()) {
-            count += random.nextInt(entry.getMaxCount() - entry.getMinCount() + 1);
-        }
+            int count = entry.getMinCount();
+            if (entry.getMaxCount() > entry.getMinCount()) {
+                count += random.nextInt(entry.getMaxCount() - entry.getMinCount() + 1);
+            }
 
-        ItemStack stack = new ItemStack(item, Math.max(1, count));
-        applyRarityFormatting(stack, entry.getCustomName(), rarity);
-        return stack;
+            ItemStack stack = new ItemStack(item, Math.max(1, count));
+
+            // NBT personnalisé (ex : GunId pour les armes TaCZ)
+            if (entry.getNbt() != null && !entry.getNbt().isEmpty()) {
+                try {
+                    CompoundTag nbtTag = TagParser.parseTag(entry.getNbt());
+                    stack.getOrCreateTag().merge(nbtTag);
+                } catch (Exception e) {
+                    LOGGER.error("[RelootMod] NBT invalide pour {} : {}", entry.getItemId(), entry.getNbt());
+                }
+            }
+
+            applyRarityFormatting(stack, entry.getCustomName(), rarity);
+            return stack;
+        }
+        return new ItemStack(Items.BREAD);
     }
 
     public static void applyRarityFormatting(ItemStack stack, String customName, RarityTier rarity) {
@@ -147,7 +185,7 @@ public class LootManager {
     }
 
     private static void loadConfig(File file) {
-        try (FileReader reader = new FileReader(file)) {
+        try (java.io.Reader reader = new InputStreamReader(new FileInputStream(file), StandardCharsets.UTF_8)) {
             JsonObject json = JsonParser.parseReader(reader).getAsJsonObject();
             for (String themeName : json.keySet()) {
                 LootTheme theme = LootTheme.fromString(themeName);
@@ -168,7 +206,11 @@ public class LootManager {
                         int min = itemObj.has("min") ? itemObj.get("min").getAsInt() : 1;
                         int max = itemObj.has("max") ? itemObj.get("max").getAsInt() : 1;
                         String name = itemObj.has("name") ? itemObj.get("name").getAsString() : "";
-                        registerEntry(theme, rarity, id, min, max, name);
+                        String nbt = null;
+                        if (itemObj.has("nbt") && !itemObj.get("nbt").isJsonNull()) {
+                            nbt = itemObj.get("nbt").isJsonPrimitive() ? itemObj.get("nbt").getAsString() : itemObj.get("nbt").toString();
+                        }
+                        registerEntry(theme, rarity, id, min, max, name, nbt);
                     }
                 }
             }
@@ -303,6 +345,7 @@ public class LootManager {
                     itemObj.addProperty("min", entry.getMinCount());
                     itemObj.addProperty("max", entry.getMaxCount());
                     itemObj.addProperty("name", entry.getCustomName());
+                    if (entry.getNbt() != null) itemObj.addProperty("nbt", entry.getNbt());
                     array.add(itemObj);
                 }
                 themeObj.add(rarityEntry.getKey().name().toLowerCase(Locale.ROOT), array);
@@ -310,7 +353,7 @@ public class LootManager {
             root.add(themeEntry.getKey().name(), themeObj);
         }
 
-        try (FileWriter writer = new FileWriter(file)) {
+        try (java.io.Writer writer = new OutputStreamWriter(new FileOutputStream(file), StandardCharsets.UTF_8)) {
             GSON.toJson(root, writer);
         } catch (IOException e) {
             e.printStackTrace();
