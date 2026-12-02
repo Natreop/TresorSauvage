@@ -26,8 +26,19 @@ public class RelootWandItem extends Item {
         super(properties);
     }
 
+    // IMPORTANT : sur un coffre/baril, le bloc consomme le clic droit AVANT useOn().
+    // onItemUseFirst() est appelé avant l'interaction du bloc : c'est lui qui ouvre le menu.
+    @Override
+    public InteractionResult onItemUseFirst(ItemStack stack, UseOnContext context) {
+        return handleUse(context);
+    }
+
     @Override
     public InteractionResult useOn(UseOnContext context) {
+        return handleUse(context);
+    }
+
+    private InteractionResult handleUse(UseOnContext context) {
         Level level = context.getLevel();
         BlockPos pos = context.getClickedPos();
 
@@ -39,7 +50,7 @@ public class RelootWandItem extends Item {
                     RelootBlockData blockData = savedData.getData(pos);
 
                     String currentTheme = (blockData != null) ? blockData.getTheme().name() : "MAGASIN_NOURRITURE";
-                    long currentCooldown = (blockData != null) ? blockData.getCooldownSeconds() : 7200L;
+                    long currentCooldown = (blockData != null) ? blockData.getCooldownSeconds() : 6300L;
                     boolean isConfigured = (blockData != null);
 
                     PacketHandler.CHANNEL.send(PacketDistributor.PLAYER.with(() -> serverPlayer),

@@ -50,32 +50,20 @@ public class RelootConfigScreen extends Screen {
         // Section Cooldown
         int cooldownY = startY + (7 * 22) + 8;
 
-        // Bouton 2 Heures (Par défaut)
-        this.addRenderableWidget(Button.builder(
-                Component.literal((selectedCooldown == 7200L ? "§a✔ " : "") + "2 Heures (Standard)"),
-                b -> {
-                    this.selectedCooldown = 7200L;
-                    rebuildWidgets();
-                }
-        ).bounds(centerX - 210, cooldownY, 135, 20).build());
-
-        // Bouton 17 Ans (Légendaire / Mythique)
-        this.addRenderableWidget(Button.builder(
-                Component.literal((selectedCooldown >= 536112000L ? "§4✔ " : "") + "17 Ans (Mythique/Légendaire)"),
-                b -> {
-                    this.selectedCooldown = 536112000L; // 17 ans en secondes
-                    rebuildWidgets();
-                }
-        ).bounds(centerX - 70, cooldownY, 170, 20).build());
-
-        // Bouton 30 min / 1h / 24h
-        this.addRenderableWidget(Button.builder(
-                Component.literal("1 Heure"),
-                b -> {
-                    this.selectedCooldown = 3600L;
-                    rebuildWidgets();
-                }
-        ).bounds(centerX + 105, cooldownY, 100, 20).build());
+        // Délais prédéfinis : 30 min / 1h45 (standard) / 3h / 17 ans
+        long[] presets = {1800L, 6300L, 10800L, 536112000L};
+        String[] labels = {"30 min", "1h45 (Standard)", "3 Heures", "17 Ans"};
+        for (int i = 0; i < presets.length; i++) {
+            final long value = presets[i];
+            boolean active = (value == 536112000L) ? selectedCooldown >= value : selectedCooldown == value;
+            this.addRenderableWidget(Button.builder(
+                    Component.literal((active ? "§a✔ " : "") + labels[i]),
+                    b -> {
+                        this.selectedCooldown = value;
+                        rebuildWidgets();
+                    }
+            ).bounds(centerX - 210 + (i * 108), cooldownY, 104, 20).build());
+        }
 
         // Boutons d'Action en bas
         int actionY = cooldownY + 28;

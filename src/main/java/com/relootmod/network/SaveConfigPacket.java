@@ -43,7 +43,12 @@ public class SaveConfigPacket {
     public static void handle(SaveConfigPacket msg, Supplier<NetworkEvent.Context> ctx) {
         ctx.get().enqueueWork(() -> {
             ServerPlayer player = ctx.get().getSender();
-            if (player != null && player.hasPermissions(2)) { // Nécessite niveau permission OP ou creative
+            if (player == null) return;
+            if (!(player.hasPermissions(2) || player.isCreative())) {
+                player.sendSystemMessage(Component.literal("§c[RelootMod] Permission refusée : il faut être OP (niveau 2), en créatif, ou avoir les commandes activées."));
+                return;
+            }
+            {
                 ServerLevel level = player.serverLevel();
                 RelootSavedData savedData = RelootSavedData.get(level);
 

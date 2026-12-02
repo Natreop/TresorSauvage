@@ -10,6 +10,7 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
@@ -23,6 +24,9 @@ public class ContainerInteractEvents {
         Level level = event.getLevel();
         BlockPos pos = event.getPos();
         Player player = event.getEntity();
+
+        // L'évènement est déclenché une fois par main : on ne traite que la main principale
+        if (event.getHand() != InteractionHand.MAIN_HAND) return;
 
         // Si le joueur tient la baguette admin, l'item s'occupe d'ouvrir le menu
         if (player.getMainHandItem().getItem() instanceof RelootWandItem ||

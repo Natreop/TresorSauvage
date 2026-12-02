@@ -6,17 +6,14 @@ license="MIT"
 modId="relootmod"
 version="1.0.0"
 displayName="Reloot Mod"
-updateJSONURL=""
-displayURL=""
-logoFile=""
 credits="Créé pour gérer le respawn de loot dans les conteneurs avec raretés et thèmes."
-authors="Herve, Antigravity"
+authors="Léo Grisard-Dubois"
 description='''
 Mod de reloot pour Minecraft 1.20.1 Forge fonctionnant en solo et sur serveur dédié.
 Permet de configurer le reloot de tous les blocs ouvrables (coffres, barils, etc.)
 avec des raretés (Commun à Mythique), des couleurs, des thèmes (Hôpital, Police,
 Supermarché/Magasin de nourriture, Armes, Bricolage...) et un délai personnalisable
-(ex: 2h standard ou 17 ans pour légendaire/mythique).
+(ex: 1h45 standard ou 17 ans pour légendaire/mythique).
 '''
 
 [[dependencies.relootmod]]
